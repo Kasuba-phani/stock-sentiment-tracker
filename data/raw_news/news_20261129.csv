@@ -22,10 +22,21 @@ date,headline,ticker,source,sentiment_label,compound
 2026-11-23 10:52:56,Evercore ISI reiterates Netflix stock rating on survey strength - Investing.com,NFLX,Google RSS,neutral,0.0
 2026-11-26 16:00:01,Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs,NVDA,CNBC Finance,negative,-0.8283160328865051
 2026-11-27 19:54:29,"U.S. stocks rebound amid AI volatility as portfolio adds Alphabet, Goldman Sachs - Traders Union",GOOGL,Google RSS,positive,0.5685602426528931
-2026-11-28 17:13:41,Alphabet stock dips near 1-year low amid heavy AI spending but AI chip sales promise growth. - Pluang,GOOGL,Google RSS,negative,-0.9220312237739563
-2026-11-26 14:12:36,Microsoft shares technical analysis: Seller pressure dominates as weak momentum persists - Traders Union,MSFT,Google RSS,negative,-0.9168055653572083
+2026-11-28 17:13:41,Alphabet stock dips near 1-year low amid heavy AI spending but AI chip sales promise growth. - Pluang,GOOGL,Google RSS,negative,-0.9220312237739564
+2026-11-26 14:12:36,Microsoft shares technical analysis: Seller pressure dominates as weak momentum persists - Traders Union,MSFT,Google RSS,negative,-0.9168055653572084
 2026-11-29 02:02:33,(MSFT) Equity Market Report (MSFT:CA) - Stock Traders Daily,MSFT,Google RSS,neutral,0.0
 2026-11-26 17:10:20,"Dow Jones AI Stocks: Nvidia, Microsoft, Amazon and the Future of the Dow - Coinpaper",MSFT,Google RSS,neutral,0.0
 2026-11-29 02:26:02,The S&P 500 Index Recently Fell to Its Lowest Level Since the 2022 Bear Market. Here's What History Says About Whether You Should Buy Stocks Right Now.,NVDA,Yahoo RSS,negative,-0.7337268590927124
 2026-11-29 03:27:02,"4 Dividend Stocks to Buy After Their 2026 Raises, Including 1 That Yields Nearly 17%",NVDA,Yahoo RSS,neutral,0.0
 2026-11-29 01:56:27,(META) Strategic Equity Report (META:CA) - Stock Traders Daily,META,Google RSS,neutral,0.0
+2026-11-29 16:41:12,A Billionaire Tech Investor Just Made a Big Bet on These 5 AI Stocks - The Globe and Mail,GOOGL,Google RSS,neutral,0.0
+2026-11-29 16:56:34,"Anthropic “Cut Its Prices by Approximately 50% in October,” per Big Short’s Steve Eisman. Growth Had Already Slowed",GOOGL,Yahoo RSS,negative,-0.895645797252655
+2026-11-29 16:33:02,A Billionaire Tech Investor Just Made a Big Bet on These 5 AI Stocks,GOOGL,Yahoo RSS,neutral,0.0
+2026-11-29 16:33:12,A Billionaire Tech Investor Just Made a Big Bet on These 5 AI Stocks - The Globe and Mail,AMZN,Google RSS,neutral,0.0
+2026-11-29 16:33:02,A Billionaire Tech Investor Just Made a Big Bet on These 5 AI Stocks,AMZN,Yahoo RSS,neutral,0.0
+2026-11-29 16:56:34,"Anthropic “Cut Its Prices by Approximately 50% in October,” per Big Short’s Steve Eisman. Growth Had Already Slowed",AMZN,Yahoo RSS,negative,-0.895645797252655
+2026-11-29 05:28:10,Nvidia stock could hit $500 by 2030 as AI data centre spending and Vera Rubin chips drive growth,NVDA,Bing RSS,neutral,0.0
+2026-11-29 16:50:02,A Bear Market in AI Stocks Could Be Good News for International ETFs -- For This 1 Big Reason,NVDA,Yahoo RSS,positive,0.7845226526260376
+2026-11-29 16:33:02,A Billionaire Tech Investor Just Made a Big Bet on These 5 AI Stocks,NVDA,Yahoo RSS,neutral,0.0
+2026-11-29 16:33:02,A Billionaire Tech Investor Just Made a Big Bet on These 5 AI Stocks,META,Yahoo RSS,neutral,0.0
+2026-11-23 14:24:00,Netflix stock slides as a risky chart pattern signals further downside risk - TradingView,NFLX,Google RSS,negative,-0.9217378497123718
