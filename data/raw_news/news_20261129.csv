@@ -1,7 +1,7 @@
 date,headline,ticker,source,sentiment_label,compound
 2026-11-28 13:00:00,"Apple, Amgen Lead 5 Dow Jones Stocks Near Buy Points - Investor's Business Daily",AAPL,Google RSS,neutral,0.0
 2026-11-28 00:49:00,Vanguard's Growth ETF Has 3 Stocks Making Up More Than a Third of It. Only 1 Has Held Up in the Tech Sell-Off. - The Motley Fool,AAPL,Google RSS,neutral,0.0
-2026-11-26 14:02:57,"The retreat of AI trading has ""helped"" Apple lead the ""FAANG"" rally! Its low capital expenditure strategy is proving defensively advantageous, and its stock price is poised for a fifth consecutive monthly gain. - 富途牛牛",AAPL,Google RSS,positive,0.9195986390113831
+2026-11-26 14:02:57,"The retreat of AI trading has ""helped"" Apple lead the ""FAANG"" rally! Its low capital expenditure strategy is proving defensively advantageous, and its stock price is poised for a fifth consecutive monthly gain. - 富途牛牛",AAPL,Google RSS,positive,0.9195986390113832
 2026-11-28 13:00:43,"Apple, Amgen Lead 5 Dow Jones Stocks Near Buy Points",AAPL,Yahoo RSS,neutral,0.0
 2026-11-28 01:09:02,Vanguard's Growth ETF Has 3 Stocks Making Up More Than a Third of It. Only 1 Has Held Up in the Tech Sell-Off.,AAPL,Yahoo RSS,neutral,0.0
 2026-11-28 00:33:22,2027 smartphone market outlook: Apple to outperform as shipments fall 5%,AAPL,Yahoo RSS,negative,-0.9745101928710938
@@ -16,8 +16,16 @@ date,headline,ticker,source,sentiment_label,compound
 2026-11-25 17:50:00,Nvidia Stock Keeps Falling. It’s Obvious Jensen Huang Wasn’t the Only Problem. - Barron's,NVDA,Google RSS,negative,-0.8336269855499268
 2026-11-24 18:16:00,Nvidia Stock Is Falling Again. Why the Jensen Jubilation Is Already Fading. - Barron's,NVDA,Google RSS,negative,-0.9220386147499084
 2026-11-28 23:51:28,"Nvidia stock drops 26% in November, worst month since April 2022 - Crypto Briefing",NVDA,Google RSS,negative,-0.9670183658599854
-2026-11-25 16:31:00,"S&P warns Nvidia's board may be compromised, puts chipmaker's rating on downgrade watch - Reuters",NVDA,Google RSS,negative,-0.9432550668716431
+2026-11-25 16:31:00,"S&P warns Nvidia's board may be compromised, puts chipmaker's rating on downgrade watch - Reuters",NVDA,Google RSS,negative,-0.9432550668716432
 2026-11-27 11:43:00,Tesla stock rallies despite lingering concerns for investors,TSLA,Bing RSS,positive,0.7373436689376831
 2026-11-28 12:02:32,The Dow Jones Just Had Its Best Week Since October 2022,META,Yahoo RSS,positive,0.5829806923866272
 2026-11-23 10:52:56,Evercore ISI reiterates Netflix stock rating on survey strength - Investing.com,NFLX,Google RSS,neutral,0.0
 2026-11-26 16:00:01,Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs,NVDA,CNBC Finance,negative,-0.8283160328865051
+2026-11-27 19:54:29,"U.S. stocks rebound amid AI volatility as portfolio adds Alphabet, Goldman Sachs - Traders Union",GOOGL,Google RSS,positive,0.5685602426528931
+2026-11-28 17:13:41,Alphabet stock dips near 1-year low amid heavy AI spending but AI chip sales promise growth. - Pluang,GOOGL,Google RSS,negative,-0.9220312237739563
+2026-11-26 14:12:36,Microsoft shares technical analysis: Seller pressure dominates as weak momentum persists - Traders Union,MSFT,Google RSS,negative,-0.9168055653572083
+2026-11-29 02:02:33,(MSFT) Equity Market Report (MSFT:CA) - Stock Traders Daily,MSFT,Google RSS,neutral,0.0
+2026-11-26 17:10:20,"Dow Jones AI Stocks: Nvidia, Microsoft, Amazon and the Future of the Dow - Coinpaper",MSFT,Google RSS,neutral,0.0
+2026-11-29 02:26:02,The S&P 500 Index Recently Fell to Its Lowest Level Since the 2022 Bear Market. Here's What History Says About Whether You Should Buy Stocks Right Now.,NVDA,Yahoo RSS,negative,-0.7337268590927124
+2026-11-29 03:27:02,"4 Dividend Stocks to Buy After Their 2026 Raises, Including 1 That Yields Nearly 17%",NVDA,Yahoo RSS,neutral,0.0
+2026-11-29 01:56:27,(META) Strategic Equity Report (META:CA) - Stock Traders Daily,META,Google RSS,neutral,0.0
