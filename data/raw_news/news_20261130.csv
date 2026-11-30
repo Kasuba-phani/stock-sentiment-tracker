@@ -1,0 +1,35 @@
+date,headline,ticker,source,sentiment_label,compound
+2026-11-28 13:00:00,"Apple, Amgen Lead 5 Dow Jones Stocks Near Buy Points - Investor's Business Daily",AAPL,Google RSS,neutral,0.0
+2026-11-28 00:49:00,Vanguard's Growth ETF Has 3 Stocks Making Up More Than a Third of It. Only 1 Has Held Up in the Tech Sell-Off. - The Motley Fool,AAPL,Google RSS,neutral,0.0
+2026-11-26 14:02:57,"The retreat of AI trading has ""helped"" Apple lead the ""FAANG"" rally! Its low capital expenditure strategy is proving defensively advantageous, and its stock price is poised for a fifth consecutive monthly gain. - 富途牛牛",AAPL,Google RSS,positive,0.9195986390113831
+2026-11-30 01:48:02,"SPCX, AAPL, NVDA, VZ, PLTR: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",AAPL,Yahoo RSS,neutral,0.0
+2026-11-28 13:00:43,"Apple, Amgen Lead 5 Dow Jones Stocks Near Buy Points",AAPL,Yahoo RSS,neutral,0.0
+2026-11-30 05:30:02,Follow the Smart Money: This Top Tech Billionaire Investor Just Bought These 3 AI Stocks After Dumping Microsoft and Meta - The Motley Fool,GOOGL,Google RSS,neutral,0.0
+2026-11-30 02:45:00,"Why One Billionaire Tech Investor Was Loading Up on These ""Magnificent Seven"" Stocks - The Motley Fool",GOOGL,Google RSS,neutral,0.0
+2026-11-29 16:13:02,A Billionaire Tech Investor Just Made a Big Bet on These 5 AI Stocks - The Motley Fool,GOOGL,Google RSS,neutral,0.0
+2026-11-30 03:10:24,"Why One Billionaire Tech Investor Was Loading Up on These ""Magnificent Seven"" Stocks - The Globe and Mail",GOOGL,Google RSS,neutral,0.0
+2026-11-27 19:54:29,"U.S. stocks rebound amid AI volatility as portfolio adds Alphabet, Goldman Sachs - Traders Union",GOOGL,Google RSS,positive,0.5685579776763916
+2026-11-30 05:50:02,Follow the Smart Money: This Top Tech Billionaire Investor Just Bought These 3 AI Stocks After Dumping Microsoft and Meta,GOOGL,Yahoo RSS,neutral,0.0
+2026-11-29 16:56:34,"Anthropic “Cut Its Prices by Approximately 50% in October,” per Big Short’s Steve Eisman. Growth Had Already Slowed",GOOGL,Yahoo RSS,negative,-0.895645797252655
+2026-11-29 16:33:02,A Billionaire Tech Investor Just Made a Big Bet on These 5 AI Stocks,GOOGL,Yahoo RSS,neutral,0.0
+2026-11-29 16:13:02,A Billionaire Tech Investor Just Made a Big Bet on These 5 AI Stocks - The Motley Fool,AMZN,Google RSS,neutral,0.0
+2026-11-29 16:33:12,A Billionaire Tech Investor Just Made a Big Bet on These 5 AI Stocks - The Globe and Mail,AMZN,Google RSS,neutral,0.0
+2026-11-29 16:56:34,"Anthropic “Cut Its Prices by Approximately 50% in October,” per Big Short’s Steve Eisman. Growth Had Already Slowed",AMZN,Yahoo RSS,negative,-0.895645797252655
+2026-11-30 02:45:00,"Why One Billionaire Tech Investor Was Loading Up on These ""Magnificent Seven"" Stocks - The Motley Fool",MSFT,Google RSS,neutral,0.0
+2026-11-30 06:09:31,Follow the Smart Money: This Top Tech Billionaire Investor Just Bought These 3 AI Stocks After Dumping Microsoft and Meta - The Globe and Mail,MSFT,Google RSS,neutral,0.0
+2026-11-28 00:49:00,Vanguard's Growth ETF Has 3 Stocks Making Up More Than a Third of It. Only 1 Has Held Up in the Tech Sell-Off. - The Motley Fool,MSFT,Google RSS,neutral,0.0
+2026-11-28 01:12:06,Vanguard's Growth ETF Has 3 Stocks Making Up More Than a Third of It. Only 1 Has Held Up in the Tech Sell-Off. - The Globe and Mail,MSFT,Google RSS,neutral,0.0
+2026-11-25 14:02:24,Microsoft shares stall below resistance at $519.23 as momentum remains mixed: weekly analysis - Traders Union,MSFT,Google RSS,negative,-0.8734843134880066
+2026-11-30 05:50:02,Follow the Smart Money: This Top Tech Billionaire Investor Just Bought These 3 AI Stocks After Dumping Microsoft and Meta,MSFT,Yahoo RSS,neutral,0.0
+2026-11-29 21:33:55,"Cramer: Why Friday's market rally, which even lifted Nvidia, looks like a turning point - CNBC",NVDA,Google RSS,neutral,0.0
+2026-11-25 17:50:00,Nvidia Stock Keeps Falling. It’s Obvious Jensen Was Not the Only Problem. - Barron's,NVDA,Google RSS,negative,-0.8776634335517883
+2026-11-30 05:50:02,Follow the Smart Money: This Top Tech Billionaire Investor Just Bought These 3 AI Stocks After Dumping Microsoft and Meta,NVDA,Yahoo RSS,neutral,0.0
+2026-11-30 01:51:13,"Dow, S&P 500, Nasdaq Futures Build On Thanksgiving Rally As Nvidia Hearing, Jobs Report Loom: TSLA, SPCX, MRK, JNJ, ABBV, MA Stocks In Focus",TSLA,Yahoo RSS,neutral,0.0
+2026-11-30 01:48:02,"SPCX, AAPL, NVDA, VZ, PLTR: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",TSLA,Yahoo RSS,neutral,0.0
+2026-11-30 05:50:02,Follow the Smart Money: This Top Tech Billionaire Investor Just Bought These 3 AI Stocks After Dumping Microsoft and Meta,TSLA,Yahoo RSS,neutral,0.0
+2026-11-29 01:56:27,(META) Strategic Equity Report (META:CA) - Stock Traders Daily,META,Google RSS,neutral,0.0
+2026-11-26 20:47:16,Meta Stock Reclaims $600 on Amazon Partnership Prospects Despite Rising AI Costs - FXLeaders,META,Google RSS,positive,0.8924883604049683
+2026-11-30 05:50:02,Follow the Smart Money: This Top Tech Billionaire Investor Just Bought These 3 AI Stocks After Dumping Microsoft and Meta,META,Yahoo RSS,neutral,0.0
+2026-11-29 16:33:02,A Billionaire Tech Investor Just Made a Big Bet on These 5 AI Stocks,META,Yahoo RSS,neutral,0.0
+2026-11-28 12:02:32,The Dow Jones Just Had Its Best Week Since October 2022,META,Yahoo RSS,positive,0.5829806923866272
+2026-11-26 16:00:01,Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs,NVDA,CNBC Finance,negative,-0.8283160328865051
