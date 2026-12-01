@@ -1,0 +1,34 @@
+date,headline,ticker,source,sentiment_label,compound
+2026-11-30 16:01:00,"Apple, Amgen Lead 5 Dow Jones Stocks Holding In Or Near Buy Zones - Investor's Business Daily",AAPL,Google RSS,neutral,0.0
+2026-11-30 20:31:45,EXCLUSIVE: Ryan Detrick Picks Favorite Magnificent Seven Stock for 2027 – ‘Become More of a Defensive Play’ - Benzinga,AAPL,Google RSS,neutral,0.0
+2026-11-28 00:49:00,Vanguard's Growth ETF Has 3 Stocks Making Up More Than a Third of It. Only 1 Has Held Up in the Tech Sell-Off. - The Motley Fool,AAPL,Google RSS,neutral,0.0
+2026-11-30 14:02:27,Apple shares weekly forecast: Overbought signals point to rising near-term risks - Traders Union,AAPL,Google RSS,positive,0.4676809012889862
+2026-11-30 16:01:18,"Apple, Amgen Lead 5 Dow Jones Stocks Holding In Or Near Buy Zones",AAPL,Yahoo RSS,positive,0.5607686042785645
+2026-11-30 20:09:59,3 AI Stocks Retail Investors May Watch If SpaceX And Tesla Merge,AAPL,Yahoo RSS,neutral,0.0
+2026-11-30 15:53:51,Citi’s Top Global Smartphone Stocks to Watch in a Downcycle,AAPL,Yahoo RSS,negative,-0.8801363110542297
+2026-11-30 14:45:00,"Caterpillar, Alphabet Inc. Cl A Share Gains Contribute To Dow's 217-Point Jump - Moomoo",GOOGL,Google RSS,positive,0.6791223883628845
+2026-11-30 20:11:24,"Dow Jones Top Gainers: Alphabet, Boeing, Caterpillar and Goldman Sachs Lead Today's Session - ChartMill",GOOGL,Google RSS,neutral,0.0
+2026-11-30 20:31:45,EXCLUSIVE: Ryan Detrick Picks Favorite Magnificent Seven Stock for 2027 – ‘Become More of a Defensive Play’ - Benzinga,GOOGL,Google RSS,neutral,0.0
+2026-11-30 22:06:21,"Is oversupply contributing to rising GPU prices, falling token costs?",GOOGL,Yahoo RSS,negative,-0.9262120723724365
+2026-11-30 18:40:50,"Best Buy, Amazon and Other Retail Stocks to Put on Your Holiday Shopping List - Barron's",AMZN,Google RSS,neutral,0.0
+2026-11-30 10:11:01,"Amazon.com, Inc. $AMZN Stock: International Private Wealth Advisors LLC Raises Position - MarketBeat",AMZN,Google RSS,positive,0.6518728137016296
+2026-11-30 22:06:21,"Is oversupply contributing to rising GPU prices, falling token costs?",AMZN,Yahoo RSS,negative,-0.9262120723724365
+2026-11-30 05:30:02,Follow the Smart Money: This Top Tech Billionaire Investor Just Bought These 3 AI Stocks After Dumping Microsoft and Meta - The Motley Fool,MSFT,Google RSS,neutral,0.0
+2026-11-30 02:45:00,"Why One Billionaire Tech Investor Was Loading Up on These ""Magnificent Seven"" Stocks - The Motley Fool",MSFT,Google RSS,neutral,0.0
+2026-11-28 00:49:00,Vanguard's Growth ETF Has 3 Stocks Making Up More Than a Third of It. Only 1 Has Held Up in the Tech Sell-Off. - The Motley Fool,MSFT,Google RSS,neutral,0.0
+2026-11-26 14:12:36,Microsoft shares technical analysis: Seller pressure dominates as weak momentum persists - Traders Union,MSFT,Google RSS,negative,-0.9168055653572083
+2026-11-29 13:51:56,Microsoft's 12% stock drop seen as buying chance amid strong Q1 growth and Azure expansion - Pluang,MSFT,Google RSS,negative,-0.9455275535583496
+2026-11-27 17:44:24,Microsoft's strong quarter and steady outlook m... - Pluang,MSFT,Google RSS,positive,0.9547801613807678
+2026-11-30 22:06:21,"Is oversupply contributing to rising GPU prices, falling token costs?",MSFT,Yahoo RSS,negative,-0.9262120723724365
+2026-12-01 09:06:02,President Donald Trump's Investment Team Dumped Home Depot in September and Purchased Shares of Nvidia on 4 Separate Occasions - The Motley Fool,NVDA,Google RSS,neutral,0.0
+2026-11-29 21:33:55,"Cramer: Why Friday's market rally, which even lifted Nvidia, looks like a turning point - CNBC",NVDA,Google RSS,neutral,0.0
+2026-12-01 09:26:02,President Donald Trump's Investment Team Dumped Home Depot in September and Purchased Shares of Nvidia on 4 Separate Occasions,NVDA,Yahoo RSS,neutral,0.0
+2026-12-01 09:15:13,"Stock market today: Dow, S&P 500, Nasdaq futures edge higher as AI trade steadies",NVDA,Yahoo RSS,positive,0.8846174478530884
+2026-12-01 08:22:02,Black Friday 2026 Spending Just Hit a Record High. 3 Stocks to Buy Now to Profit From the Trend.,NVDA,Yahoo RSS,positive,0.7649410367012024
+2026-11-30 17:00:00,"Anthropic, Tesla shares rise as tech stocks continue strong comeback - New York Post",TSLA,Google RSS,positive,0.9066106081008911
+2026-11-30 22:54:24,AI stocks and Tesla lift Nasdaq 100 as rebound continues - www.tmgm.com,TSLA,Google RSS,neutral,0.0
+2026-11-30 21:16:49,US stocks climb as tech firms extend recovery,TSLA,Yahoo RSS,negative,-0.44382163882255554
+2026-11-30 05:30:02,Follow the Smart Money: This Top Tech Billionaire Investor Just Bought These 3 AI Stocks After Dumping Microsoft and Meta - The Motley Fool,META,Google RSS,neutral,0.0
+2026-11-30 15:05:44,Meta Platforms stock rallies as momentum signals support further gains amid short-term overheating risk - Traders Union,META,Google RSS,positive,0.9079990386962891
+2026-11-30 18:07:13,Meta (META) Muse User Growth And Commerce Deals Keep Building,META,Yahoo RSS,positive,0.7520197629928589
+2026-11-26 16:00:01,Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs,NVDA,CNBC Finance,negative,-0.8283151984214783
