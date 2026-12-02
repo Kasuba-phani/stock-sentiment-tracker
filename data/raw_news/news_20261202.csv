@@ -1,0 +1,14 @@
+date,headline,ticker,source,sentiment_label,compound
+2026-11-30 16:01:00,"Apple, Amgen Lead 5 Dow Jones Stocks Holding In Or Near Buy Zones - Investor's Business Daily",AAPL,Google RSS,neutral,0.0
+2026-11-30 20:31:45,EXCLUSIVE: Ryan Detrick Picks Favorite Magnificent Seven Stock for 2027 – ‘Become More of a Defensive Play’ - Benzinga,AAPL,Google RSS,neutral,0.0
+2026-11-30 14:45:00,"Caterpillar, Alphabet Inc. Cl A Share Gains Contribute To Dow's 217-Point Jump - Moomoo",GOOGL,Google RSS,positive,0.6791214346885681
+2026-12-01 22:14:03,"Update: US Equity Indexes Rise as Communication Services, Technology Boost AI Trade; Treasury Yields Surge With Crude Oil",GOOGL,Yahoo RSS,positive,0.9323842525482178
+2026-12-01 12:38:00,Amazon Won November Among the Magnificent 7 Stocks. Nvidia Lost 25% - 24/7 Wall St.,AMZN,Google RSS,negative,-0.9374732375144958
+2026-11-30 18:39:00,"Best Buy, Amazon and Other Retail Stocks to Put on Your Holiday Shopping List - Barron's",AMZN,Google RSS,neutral,0.0
+2026-11-30 02:45:00,"Why One Billionaire Tech Investor Was Loading Up on These ""Magnificent Seven"" Stocks - The Motley Fool",MSFT,Google RSS,neutral,0.0
+2026-12-01 20:45:21,Nvidia and other AI stocks recover more of their losses as Wall Street's winning streak hits 3 days - Toledo Blade,NVDA,Google RSS,negative,-0.9227266907691956
+2026-11-25 17:50:00,Nvidia Stock Keeps Falling. It’s Obvious Jensen Was Not the Only Problem. - Barron's,NVDA,Google RSS,negative,-0.8776634335517883
+2026-12-02 05:21:19,Dollar steady at near 21-mth high on rate hike bets; yen at intervention levels,NVDA,Yahoo RSS,positive,0.6913033723831177
+2026-12-01 15:30:39,"Tesla stock climbs on SpaceX merger rumors, analyst upgrade - StreetInsider",TSLA,Google RSS,positive,0.5001779198646545
+2026-11-30 17:00:00,"Anthropic, Tesla shares rise as tech stocks continue strong comeback - New York Post",TSLA,Google RSS,positive,0.9066104292869568
+2026-11-26 16:00:01,Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs,NVDA,CNBC Finance,negative,-0.8283160328865051
