@@ -1,0 +1,28 @@
+date,headline,ticker,source,sentiment_label,compound
+2026-11-30 20:31:45,EXCLUSIVE: Ryan Detrick Picks Favorite Magnificent Seven Stock for 2027 – ‘Become More of a Defensive Play’ - Benzinga,AAPL,Google RSS,neutral,0.0
+2026-12-03 09:57:54,"Amazon, Microsoft Among Tech Companies Backing US Push for Post-Quantum Cybersecurity",AAPL,Yahoo RSS,neutral,0.0
+2026-12-02 11:49:19,Baird raises Alphabet stock price target to $383 on TPU sales outlook - Investing.com,GOOGL,Google RSS,neutral,0.0
+2026-12-02 17:33:02,Why Is Oracle Stock Falling Wednesday? - Benzinga,GOOGL,Google RSS,negative,-0.9130728244781494
+2026-12-03 09:57:54,"Amazon, Microsoft Among Tech Companies Backing US Push for Post-Quantum Cybersecurity",GOOGL,Yahoo RSS,neutral,0.0
+2026-12-03 00:47:17,"Amazon, Meta and Alphabet Are Now “a Third” of the AA Bond Index. That’s a Problem for Their Borrowing Costs",GOOGL,Yahoo RSS,negative,-0.7542498111724854
+2026-12-03 09:57:54,"Amazon, Microsoft Among Tech Companies Backing US Push for Post-Quantum Cybersecurity",AMZN,Yahoo RSS,neutral,0.0
+2026-12-03 00:47:17,"Amazon, Meta and Alphabet Are Now “a Third” of the AA Bond Index. That’s a Problem for Their Borrowing Costs",AMZN,Yahoo RSS,negative,-0.7542498111724854
+2026-12-02 21:16:41,Microsoft Stock Leads Large Cap Growth Picks As Rate Fears Return - Simply Wall St,MSFT,Google RSS,positive,0.4143790304660797
+2026-12-02 15:00:28,Microsoft Short Interest Rises As Bears Remain Below August Peak - Benzinga,MSFT,Google RSS,negative,-0.6880039572715759
+2026-12-02 15:31:30,Microsoft stock price forecast: Failure to reclaim $480 could deepen losses - Traders Union,MSFT,Google RSS,negative,-0.945094645023346
+2026-12-02 19:43:33,Microsoft stock trends downward amid heightened competition and external policy risks to AI and cloud business - Traders Union,MSFT,Google RSS,negative,-0.9745843410491943
+2026-12-02 14:07:30,MSFT shares stall near $472 support while momentum indicators eye potential bounce: weekly analysis - Traders Union,MSFT,Google RSS,negative,-0.9030206799507141
+2026-11-29 13:51:56,Microsoft's 12% stock drop seen as buying chance amid strong Q1 growth and Azure expansion - Pluang,MSFT,Google RSS,negative,-0.9455275535583496
+2026-12-01 19:42:34,Microsoft trends lower with operational setbacks and inflation risk in focus - Traders Union,MSFT,Google RSS,negative,-0.9180006384849548
+2026-12-02 08:18:00,Microsoft stock: November outage to cut cloud growth this quarter,MSFT,Bing RSS,negative,-0.9688352942466736
+2026-12-03 09:57:54,"Amazon, Microsoft Among Tech Companies Backing US Push for Post-Quantum Cybersecurity",MSFT,Yahoo RSS,neutral,0.0
+2026-12-03 01:44:00,"Stocks up for sixth day, but Nvidia and Fed concerns temper mood - Reuters",NVDA,Google RSS,negative,-0.9192416667938232
+2026-12-01 21:51:00,"Nvidia Stock Is Down 40% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028. - Nasdaq",NVDA,Google RSS,negative,-0.9527945518493652
+2026-12-02 12:49:14,Nvidia stock volatility: 31.5% rebound in one day - Opening Bell Daily,NVDA,Google RSS,positive,0.819190502166748
+2026-12-03 08:37:23,European shares pause after five-day streak on tech fatigue,NVDA,Yahoo RSS,negative,-0.7914937734603882
+2026-12-01 15:30:39,"Tesla stock climbs on SpaceX merger rumors, analyst upgrade - StreetInsider",TSLA,Google RSS,positive,0.5001779198646545
+2026-12-02 14:25:32,Tesla stock weekly forecast: Sharp price surge approaches resistance at the upper range - Traders Union,TSLA,Google RSS,neutral,0.0
+2026-12-03 00:47:17,"Amazon, Meta and Alphabet Are Now “a Third” of the AA Bond Index. That’s a Problem for Their Borrowing Costs",META,Yahoo RSS,negative,-0.7542498111724854
+2026-12-02 15:22:42,Netflix stock drops near 52-week low amid broad tech selloff - StreetInsider,NFLX,Google RSS,negative,-0.9576525092124939
+2026-12-02 21:51:20,Netflix spent a record $4.8 billion buying back shares in the third quarter as its stock later fell to about $60. - Pluang,NFLX,Google RSS,negative,-0.9148465991020203
+2026-11-26 16:00:01,Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs,NVDA,CNBC Finance,negative,-0.8283160328865051
