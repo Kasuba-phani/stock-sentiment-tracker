@@ -27,7 +27,7 @@ date,headline,ticker,source,sentiment_label,compound
 2026-12-04 14:51:40,"Large Language Model (LLM) Content Filtering Global Market Report 2026 | Capitalize on 25.6% CAGR Through 2030 with Microsoft, Alphabet, OpenAI, Anthropic, and Mistral AI - Supply Chain Digital",GOOGL,Google RSS,positive,0.8830727934837341
 2026-12-04 15:17:28,"The US lost 6,000 jobs in November: The Fed will hike anyway",GOOGL,Yahoo RSS,negative,-0.921647310256958
 2026-12-04 15:17:28,"The US lost 6,000 jobs in November: The Fed will hike anyway",AMZN,Yahoo RSS,negative,-0.921647310256958
-2026-12-04 12:12:29,Microsoft Stocks Fall 1.9% Despite Snowflake's Multi-Billion-Dollar Azure Commitment - TradingView,MSFT,Google RSS,negative,-0.9711001515388489
+2026-12-04 12:12:29,Microsoft Stocks Fall 1.9% Despite Snowflake's Multi-Billion-Dollar Azure Commitment - TradingView,MSFT,Google RSS,negative,-0.9711001515388488
 2026-12-04 13:20:15,"Anthropic Joins Nasdaq-100: Impact on Nvidia, Microsoft, Amazon & AI Stocks - Coinpaper",MSFT,Google RSS,neutral,0.0
 2026-12-04 12:11:47,Snowflake Stocks Fall 4.6% Despite Raised Guidance and Bigger Microsoft Deal - TradingView,MSFT,Google RSS,negative,-0.9699029326438904
 2026-12-04 15:17:28,"The US lost 6,000 jobs in November: The Fed will hike anyway",MSFT,Yahoo RSS,negative,-0.921647310256958
@@ -39,3 +39,14 @@ date,headline,ticker,source,sentiment_label,compound
 2026-12-04 10:11:54,"Wall Street Wrap: Goldman, Scotiabank See Bargains In MU And META Stocks While TMUS Faces A Starlink Reckoning - TradingView",META,Google RSS,neutral,0.0
 2026-12-04 15:17:28,"The US lost 6,000 jobs in November: The Fed will hike anyway",META,Yahoo RSS,negative,-0.921647310256958
 2026-12-04 10:11:54,"Wall Street Wrap: Goldman, Scotiabank See Bargains In MU And META Stocks While TMUS Faces A Starlink Reckoning",META,Yahoo RSS,positive,0.5563621520996094
+2026-12-04 18:46:03,Apple Stocks Move Higher While AI Chip Names Slide on OpenAI Report,AAPL,Yahoo RSS,negative,-0.9153605103492737
+2026-12-04 17:36:05,Why Is Galaxy Digital Stock Falling Friday? - Benzinga,GOOGL,Google RSS,negative,-0.920977771282196
+2026-12-04 19:05:46,Alphabet Stocks Edge Lower as Google Pushes TPUs Through More Partners - TradingView,GOOGL,Google RSS,negative,-0.954208254814148
+2026-12-04 20:10:45,"Dow Jones Top Decliners in Today's Session: NVDA, MSFT, NKE, GS, GOOGL - ChartMill",GOOGL,Google RSS,neutral,0.0
+2026-12-04 18:21:48,Amazon stock drops on AI demand fears and job cuts - StreetInsider,AMZN,Google RSS,negative,-0.9631189107894897
+2026-12-04 21:53:50,"If AI Slows, Trump’s Top Economist Says US Growth “Would Be Slightly Negative.” Nvidia Carries That Weight",AMZN,Yahoo RSS,negative,-0.843574583530426
+2026-12-04 21:53:50,"If AI Slows, Trump’s Top Economist Says US Growth “Would Be Slightly Negative.” Nvidia Carries That Weight",MSFT,Yahoo RSS,negative,-0.843574583530426
+2026-12-04 21:14:42,Nvidia shares tumble and US markets slide on ongoing AI concerns - BBC,NVDA,Google RSS,negative,-0.9561091065406799
+2026-12-04 21:33:24,Wall Street records sharp drop as Nvidia sparks fresh AI worries - Reuters,NVDA,Google RSS,negative,-0.9293835759162903
+2026-12-04 23:10:25,"Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q Filing; Fed Rate Hike, 23-Hour Trading Ahead",NVDA,Yahoo RSS,negative,-0.7789086699485779
+2026-12-04 21:53:50,"If AI Slows, Trump’s Top Economist Says US Growth “Would Be Slightly Negative.” Nvidia Carries That Weight",META,Yahoo RSS,negative,-0.843574583530426
