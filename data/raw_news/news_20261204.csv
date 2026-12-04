@@ -1,20 +1,20 @@
 date,headline,ticker,source,sentiment_label,compound
 2026-12-02 11:49:19,Baird raises Alphabet stock price target to $383 on TPU sales outlook - Investing.com,GOOGL,Google RSS,neutral,0.0
 2026-12-03 15:52:12,Why Is Galaxy Digital Stock Falling on Thursday? - Benzinga,GOOGL,Google RSS,negative,-0.8086134791374207
-2026-12-04 00:45:00,Bitcoin crashes to its lowest since August 2024,GOOGL,Yahoo RSS,negative,-0.9622227549552917
+2026-12-04 00:45:00,Bitcoin crashes to its lowest since August 2024,GOOGL,Yahoo RSS,negative,-0.9622227549552916
 2026-12-03 12:37:00,Jeff Bezos sends strong signal to Amazon stock investors - TheStreet,AMZN,Google RSS,positive,0.7622783780097961
 2026-12-04 00:50:00,Prediction: Amazon Will Be 1 of the Dow's Best Stocks of 2027. Here's Why It's a Buy in December. - Nasdaq,AMZN,Google RSS,neutral,0.0
 2026-12-01 12:38:00,Amazon Won November Among the Magnificent 7 Stocks. Nvidia Lost 25% - 24/7 Wall St.,AMZN,Google RSS,negative,-0.9374732375144958
 2026-12-04 00:50:00,Prediction: Amazon Will Be 1 of the Dow's Best Stocks of 2027. Here's Why It's a Buy in December. - AOL.com,AMZN,Google RSS,neutral,0.0
 2026-12-03 04:37:00,Jeff Bezos sends strong signal to Amazon stock investors,AMZN,Bing RSS,positive,0.8751570582389832
 2026-12-04 00:50:02,Prediction: Amazon Will Be 1 of the Dow's Best Stocks of 2027. Here's Why It's a Buy in December.,AMZN,Yahoo RSS,neutral,0.0
-2026-12-02 21:16:41,Microsoft Stock Leads Large Cap Growth Picks As Rate Fears Return - Simply Wall St,MSFT,Google RSS,positive,0.41437941789627075
+2026-12-02 21:16:41,Microsoft Stock Leads Large Cap Growth Picks As Rate Fears Return - Simply Wall St,MSFT,Google RSS,positive,0.4143794178962707
 2026-12-02 15:31:30,Microsoft stock price forecast: Failure to reclaim $480 could deepen losses - Traders Union,MSFT,Google RSS,negative,-0.9450945258140564
 2026-12-03 18:32:00,Microsoft Stock Drops as Encryption Fears Hit Big Tech and Costly Outlook Outage Still Haunts Investors,MSFT,Bing RSS,negative,-0.960084855556488
 2026-12-03 21:26:11,5 Best Dow Jones Stocks To Buy Right Now,MSFT,Yahoo RSS,neutral,0.0
 2026-12-03 18:58:48,"Jensen Huang Says He ""Did Not See Clearly Enough."" Is Nvidia Stock Still a Buy? - The Motley Fool",NVDA,Google RSS,neutral,0.0
 2026-12-03 19:18:00,"Jensen Huang Says He ""Did Not See Clearly Enough."" Is Nvidia Stock Still a Buy? - Nasdaq",NVDA,Google RSS,neutral,0.0
-2026-12-03 00:41:00,"Nvidia Is Down 35% From Its High. History Suggests a $5,000 Investment Made Now Will Be Worth This Much by 2027. - Nasdaq",NVDA,Google RSS,negative,-0.9551926851272583
+2026-12-03 00:41:00,"Nvidia Is Down 35% From Its High. History Suggests a $5,000 Investment Made Now Will Be Worth This Much by 2027. - Nasdaq",NVDA,Google RSS,negative,-0.9551926851272584
 2026-12-01 21:51:00,"Nvidia Stock Is Down 40% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028. - Nasdaq",NVDA,Google RSS,negative,-0.9527945518493652
 2026-12-02 23:01:28,Nvidia stock falls 3% as Wall Street finishes mixed - The Business Journal,NVDA,Google RSS,negative,-0.9500382542610168
 2026-12-03 10:58:00,"Jensen Huang Says He ""Did Not See Clearly Enough."" Is Nvidia Stock Still a Buy?",NVDA,Bing RSS,neutral,0.0
@@ -22,4 +22,20 @@ date,headline,ticker,source,sentiment_label,compound
 2026-12-03 23:02:21,Elon Musk: Personal ‘C-3PO or R2-D2’ Optimus robots are coming in a year,TSLA,Yahoo RSS,neutral,0.0
 2026-12-03 14:19:22,Meta Platforms stock weekly forecast: Uptrend intact as key resistance looms near $655 - Traders Union,META,Google RSS,positive,0.8619791865348816
 2026-12-01 21:04:53,Meta stock price closes at $647.97 after analyst upgrade - JournalArta,META,Google RSS,neutral,0.0
-2026-12-02 15:22:42,Netflix stock drops near 52-week low amid broad tech selloff - StreetInsider,NFLX,Google RSS,negative,-0.9576525092124939
+2026-12-02 15:22:42,Netflix stock drops near 52-week low amid broad tech selloff - StreetInsider,NFLX,Google RSS,negative,-0.957652509212494
+2026-12-04 14:40:41,Apple stock declines amid sustained seller pressure and downward price move - Traders Union,AAPL,Google RSS,negative,-0.9668617844581604
+2026-12-04 14:51:40,"Large Language Model (LLM) Content Filtering Global Market Report 2026 | Capitalize on 25.6% CAGR Through 2030 with Microsoft, Alphabet, OpenAI, Anthropic, and Mistral AI - Supply Chain Digital",GOOGL,Google RSS,positive,0.8830727934837341
+2026-12-04 15:17:28,"The US lost 6,000 jobs in November: The Fed will hike anyway",GOOGL,Yahoo RSS,negative,-0.921647310256958
+2026-12-04 15:17:28,"The US lost 6,000 jobs in November: The Fed will hike anyway",AMZN,Yahoo RSS,negative,-0.921647310256958
+2026-12-04 12:12:29,Microsoft Stocks Fall 1.9% Despite Snowflake's Multi-Billion-Dollar Azure Commitment - TradingView,MSFT,Google RSS,negative,-0.9711001515388489
+2026-12-04 13:20:15,"Anthropic Joins Nasdaq-100: Impact on Nvidia, Microsoft, Amazon & AI Stocks - Coinpaper",MSFT,Google RSS,neutral,0.0
+2026-12-04 12:11:47,Snowflake Stocks Fall 4.6% Despite Raised Guidance and Bigger Microsoft Deal - TradingView,MSFT,Google RSS,negative,-0.9699029326438904
+2026-12-04 15:17:28,"The US lost 6,000 jobs in November: The Fed will hike anyway",MSFT,Yahoo RSS,negative,-0.921647310256958
+2026-12-04 16:12:00,"Retail Analytics Market Report 2026-2034 Forecasts Growth from $12.1 Billion (2025) to $46.3 Billion by 2034, Profiling Microsoft, Oracle, SAP, IBM, Adobe, SAS & Other Key Players",MSFT,Yahoo RSS,positive,0.8780843615531921
+2026-12-04 14:36:00,"Assistive Technology for Students with Learning Disabilities - Global Market Report 2026 |  Microsoft, Texthelp, and Tobii Dynavox Compete for Share in the $4.4 Billion-Projected Market",MSFT,Yahoo RSS,positive,0.5108649730682373
+2026-12-04 15:57:02,"Why Cybersecurity Stocks Surged Thursday, and Why the Premium May Be Worth It",NVDA,Yahoo RSS,neutral,0.0
+2026-12-04 15:17:28,"The US lost 6,000 jobs in November: The Fed will hike anyway",TSLA,Yahoo RSS,negative,-0.921647310256958
+2026-12-04 15:55:02,"‘There Isn’t a Credible Threat,’ Michael Saylor Says of the Quantum Scare. Strategy Still Is Still Down 6% as Bitcoin Stocks Stay Under Pressure",TSLA,Yahoo RSS,negative,-0.9705584049224854
+2026-12-04 10:11:54,"Wall Street Wrap: Goldman, Scotiabank See Bargains In MU And META Stocks While TMUS Faces A Starlink Reckoning - TradingView",META,Google RSS,neutral,0.0
+2026-12-04 15:17:28,"The US lost 6,000 jobs in November: The Fed will hike anyway",META,Yahoo RSS,negative,-0.921647310256958
+2026-12-04 10:11:54,"Wall Street Wrap: Goldman, Scotiabank See Bargains In MU And META Stocks While TMUS Faces A Starlink Reckoning",META,Yahoo RSS,positive,0.5563621520996094
