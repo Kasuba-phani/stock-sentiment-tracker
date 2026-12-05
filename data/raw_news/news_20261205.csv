@@ -1,0 +1,21 @@
+date,headline,ticker,source,sentiment_label,compound
+2026-12-04 18:46:03,Apple Stocks Move Higher While AI Chip Names Slide on OpenAI Report,AAPL,Yahoo RSS,negative,-0.9153605103492737
+2026-12-04 17:36:05,Why Is Galaxy Digital Stock Falling Friday? - Benzinga,GOOGL,Google RSS,negative,-0.920977771282196
+2026-12-04 19:05:46,Alphabet Stocks Edge Lower as Google Pushes TPUs Through More Partners - TradingView,GOOGL,Google RSS,negative,-0.954208254814148
+2026-12-02 11:49:19,Baird raises Alphabet stock price target to $383 on TPU sales outlook - Investing.com,GOOGL,Google RSS,neutral,0.0
+2026-12-04 20:10:45,"Dow Jones Top Decliners in Today's Session: NVDA, MSFT, NKE, GS, GOOGL - ChartMill",GOOGL,Google RSS,neutral,0.0
+2026-12-03 12:37:00,Jeff Bezos sends strong signal to Amazon stock investors - TheStreet,AMZN,Google RSS,positive,0.7622786164283752
+2026-12-04 18:21:48,Amazon stock drops on AI demand fears and job cuts - StreetInsider,AMZN,Google RSS,negative,-0.9631189107894897
+2026-12-04 00:50:00,Prediction: Amazon Will Be 1 of the Dow's Best Stocks of 2027. Here's Why It's a Buy in December. - Nasdaq,AMZN,Google RSS,neutral,0.0
+2026-12-03 04:37:00,Jeff Bezos sends strong signal to Amazon stock investors,AMZN,Bing RSS,positive,0.8751570582389832
+2026-12-04 21:53:50,"If AI Slows, Trump’s Top Economist Says US Growth “Would Be Slightly Negative.” Nvidia Carries That Weight",AMZN,Yahoo RSS,negative,-0.843574583530426
+2026-12-04 12:12:29,Microsoft Stocks Fall 1.9% Despite Snowflake's Multi-Billion-Dollar Azure Commitment - TradingView,MSFT,Google RSS,negative,-0.9711001515388489
+2026-12-04 20:10:45,"Dow Jones Top Decliners in Today's Session: NVDA, MSFT, NKE, GS, GOOGL - ChartMill",MSFT,Google RSS,neutral,0.0
+2026-12-04 21:53:50,"If AI Slows, Trump’s Top Economist Says US Growth “Would Be Slightly Negative.” Nvidia Carries That Weight",MSFT,Yahoo RSS,negative,-0.843574583530426
+2026-12-03 19:18:00,"Jensen Huang Says He ""Did Not See Clearly Enough."" Is Nvidia Stock Still a Buy? - Nasdaq",NVDA,Google RSS,neutral,0.0
+2026-12-03 18:58:48,"Jensen Huang Says He ""Did Not See Clearly Enough."" Is Nvidia Stock Still a Buy? - The Motley Fool",NVDA,Google RSS,neutral,0.0
+2026-12-05 04:13:21,3 AI Chip Stocks Investors May Watch After Nvidia Control Weakness Disclosure,NVDA,Yahoo RSS,neutral,0.0
+2026-12-05 02:58:01,"Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",NVDA,Yahoo RSS,negative,-0.8201057314872742
+2026-12-04 10:11:54,"Wall Street Wrap: Goldman, Scotiabank See Bargains In MU And META Stocks While TMUS Faces A Starlink Reckoning - TradingView",META,Google RSS,neutral,0.0
+2026-12-04 21:53:50,"If AI Slows, Trump’s Top Economist Says US Growth “Would Be Slightly Negative.” Nvidia Carries That Weight",META,Yahoo RSS,negative,-0.843574583530426
+2026-12-02 15:22:42,Netflix stock drops near 52-week low amid broad tech selloff - StreetInsider,NFLX,Google RSS,negative,-0.9576525092124939
