@@ -20,3 +20,12 @@ date,headline,ticker,source,sentiment_label,compound
 2026-12-06 04:37:00,Goldman Sachs sends a strong signal to Nvidia stock investors,NVDA,Bing RSS,positive,0.9323903918266296
 2026-12-06 11:08:00,"A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week",NVDA,Yahoo RSS,neutral,0.0
 2026-12-06 03:55:02,Elon Musk and Jensen Huang Agree on AI's Biggest Bottleneck. 2 Industrial Stocks That Sell the Fix.,TSLA,Yahoo RSS,neutral,0.0
+2026-12-06 21:29:20,Musk Says Anthropic’s Founders Left OpenAI Because They “Didn’t Trust Sam Altman for Good Reason.” Microsoft Backs OpenAI - TIKR.com,MSFT,Google RSS,neutral,0.0
+2026-12-06 21:05:18,Musk Says Anthropic’s Founders Left OpenAI Because They “Didn’t Trust Sam Altman for Good Reason.” Microsoft Backs OpenAI,MSFT,Yahoo RSS,negative,-0.5309478044509888
+2026-12-03 18:58:48,"Jensen Huang Says He ""Did Not See Clearly Enough."" Is Nvidia Stock Still a Buy? - The Motley Fool",NVDA,Google RSS,neutral,0.0
+2026-12-06 19:30:00,"Investors expect the Fed to pencil in about 2 hikes for 2027 — more would be ‘a hawkish signal,’ a top economist says",NVDA,Yahoo RSS,negative,-0.55562424659729
+2026-12-06 19:00:00,"Fed Interest Rates, Home Sales, Broadcom, Costco, Toll Brothers, Lululemon, and More to Watch This Week",NVDA,Yahoo RSS,neutral,0.0
+2026-12-06 19:01:39,"'The bubble is not bursting, it's deflating': Wall Street strategists weigh in on a volatile AI trade",NVDA,Yahoo RSS,negative,-0.9022119641304016
+2026-12-06 21:05:18,Musk Says Anthropic’s Founders Left OpenAI Because They “Didn’t Trust Sam Altman for Good Reason.” Microsoft Backs OpenAI,TSLA,Yahoo RSS,negative,-0.5309478044509888
+2026-12-06 17:20:02,"Meta, Reddit, or AppLovin? Why Investors May Want to Pounce on 2 of These Ad Stocks Right Now but Wait on the Third. - AOL.com",META,Google RSS,neutral,0.0
+2026-12-06 10:00:02,"Meta, Reddit, or AppLovin? Why Investors May Want to Pounce on 2 of These Ad Stocks Right Now but Wait on the Third.",META,Bing RSS,neutral,0.0
