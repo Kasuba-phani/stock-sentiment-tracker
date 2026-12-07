@@ -8,8 +8,8 @@ date,headline,ticker,source,sentiment_label,compound
 2026-12-07 00:56:35,Bitcoin rises to $46.5k after encryption fears spark crypto crash,AMZN,Yahoo RSS,negative,-0.5307435989379883
 2026-12-06 10:30:00,"Nvidia, Apple, Microsoft: Billionaire Ken Fisher Shrugs Off Rate Hike Fears — These Are the Tech Stocks He’s Betting $45.3 Billion On - TipRanks",MSFT,Google RSS,neutral,0.0
 2026-12-06 21:29:20,Musk Says Anthropic’s Founders Left OpenAI Because They “Didn’t Trust Sam Altman for Good Reason.” Microsoft Backs OpenAI - TIKR.com,MSFT,Google RSS,neutral,0.0
-2026-12-05 21:02:08,Microsoft shares fall 2–4% as OpenAI revenue stall and cloud outage weigh - PrimeXBT,MSFT,Google RSS,negative,-0.9674286842346191
-2026-12-04 12:12:29,Microsoft Stocks Fall 1.9% Despite Snowflake's Multi-Billion-Dollar Azure Commitment - TradingView,MSFT,Google RSS,negative,-0.9711001515388489
+2026-12-05 21:02:08,Microsoft shares fall 2–4% as OpenAI revenue stall and cloud outage weigh - PrimeXBT,MSFT,Google RSS,negative,-0.9674286842346193
+2026-12-04 12:12:29,Microsoft Stocks Fall 1.9% Despite Snowflake's Multi-Billion-Dollar Azure Commitment - TradingView,MSFT,Google RSS,negative,-0.9711001515388488
 2026-12-06 23:15:17,Microsoft And 2 Top Undervalued Stocks To Watch,MSFT,Yahoo RSS,neutral,0.0
 2026-12-07 01:33:02,The Best 3 ETFs to Buy for 2027 That Don't Lean on AI Stocks,MSFT,Yahoo RSS,neutral,0.0
 2026-12-06 21:05:18,Musk Says Anthropic’s Founders Left OpenAI Because They “Didn’t Trust Sam Altman for Good Reason.” Microsoft Backs OpenAI,MSFT,Yahoo RSS,negative,-0.530947208404541
@@ -26,3 +26,20 @@ date,headline,ticker,source,sentiment_label,compound
 2026-12-06 17:00:02,"Meta, Reddit, or AppLovin? Why Investors May Want to Pounce on 2 of These Ad Stocks Right Now but Wait on the Third. - The Motley Fool",META,Google RSS,neutral,0.0
 2026-12-06 10:00:02,"Meta, Reddit, or AppLovin? Why Investors May Want to Pounce on 2 of These Ad Stocks Right Now but Wait on the Third.",META,Bing RSS,neutral,0.0
 2026-12-05 15:10:50,Top 3 Founder Led Stocks To Watch In December 2026,META,Yahoo RSS,neutral,0.0
+2026-12-07 14:08:35,Apple stock consolidation persists as probabilities tilt slightly toward recovery: weekly analysis - Traders Union,AAPL,Google RSS,neutral,0.0
+2026-12-04 18:21:48,Amazon stock drops on AI demand fears and job cuts - StreetInsider,AMZN,Google RSS,negative,-0.9631189107894897
+2026-12-07 14:03:01,Intel Is Falling Despite Reported Tesla Chip Talks. Is the Selloff a Buying Opportunity?,MSFT,Yahoo RSS,negative,-0.9341943860054016
+2026-12-07 13:03:47,Investors May Be Overlooking This Stock’s Biggest Growth Opportunity,MSFT,Yahoo RSS,negative,-0.4738446772098541
+2026-12-07 14:34:00,"Stocks open mostly lower, as continued Nvidia woes and Tesla's stock selloff trip up tech - MarketWatch",NVDA,Google RSS,negative,-0.955229640007019
+2026-12-07 12:51:25,"Stocks fall before Nvidia earnings, Fed meeting - Reuters",NVDA,Google RSS,negative,-0.5149743556976318
+2026-12-07 12:46:22,Nvidia stock extends slide as internal control weaknesses cloud Jensen Huang's future - Quartz,NVDA,Google RSS,negative,-0.9628384709358215
+2026-12-07 11:30:00,"Traders flinch as Bitcoin, Nvidia, and the Fed set negative tone for stocks - Fortune",NVDA,Google RSS,negative,-0.965877115726471
+2026-12-07 00:57:00,"Nvidia's stock hits fresh intraday lows, with most of the selling starting after the end of 'overnight' trading",NVDA,Bing RSS,negative,-0.9653100371360779
+2026-12-07 05:36:44,"Stock market today: Nasdaq, S&P 500 futures slide as Nvidia leads chip stock sell-off, Tesla plunges",NVDA,Bing RSS,negative,-0.9654546976089478
+2026-12-07 14:31:50,Sands Capital Remains Bullish on NVIDIA (NVDA) Despite Supply Constraints,NVDA,Yahoo RSS,positive,0.9120999574661255
+2026-12-07 14:17:39,"Wall Street Futures Fall Sharply as Tesla and Nvidia Decline Ahead of Federal Reserve Rate Decision: Dow Jones, S&P, Nasdaq",NVDA,Yahoo RSS,negative,-0.9273309707641602
+2026-12-07 14:16:34,"Dow Jones, Nasdaq, S&P 500 weekly preview: Fed decision looms after AI-led selloff",NVDA,Yahoo RSS,neutral,0.0
+2026-12-07 12:50:14,Wall Street braces for a Fed hike Wednesday as Tesla and Nvidia drag tech lower - Quartz,TSLA,Google RSS,negative,-0.9419400095939636
+2026-12-07 14:42:56,"Nvidia shares plummeted 8%, Tesla shares 13%: they dragged down the Nasdaq 100 index - Oninvest",TSLA,Google RSS,negative,-0.9656649827957153
+2026-12-07 14:17:39,"Wall Street Futures Fall Sharply as Tesla and Nvidia Decline Ahead of Federal Reserve Rate Decision: Dow Jones, S&P, Nasdaq",TSLA,Yahoo RSS,negative,-0.9273309707641602
+2026-12-07 14:15:45,"Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",TSLA,Yahoo RSS,neutral,0.0
