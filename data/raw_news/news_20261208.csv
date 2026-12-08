@@ -1,0 +1,24 @@
+date,headline,ticker,source,sentiment_label,compound
+2026-12-07 14:08:35,Apple stock consolidation persists as probabilities tilt slightly toward recovery: weekly analysis - Traders Union,AAPL,Google RSS,neutral,0.0
+2026-12-07 21:57:00,My Top 3 Stocks to Buy Before 2026 Ends - Nasdaq,GOOGL,Google RSS,neutral,0.0
+2026-12-07 20:25:16,JPMorgan: 'The AI supercycle remains intact' despite the sell-off in AI stocks,GOOGL,Yahoo RSS,positive,0.9278435707092285
+2026-12-07 19:25:00,My Top 5 Stocks to Buy Before 2026 Ends - Nasdaq,AMZN,Google RSS,neutral,0.0
+2026-12-04 18:21:48,Amazon stock drops on AI demand fears and job cuts - StreetInsider,AMZN,Google RSS,negative,-0.9631189107894897
+2026-12-07 20:25:16,JPMorgan: 'The AI supercycle remains intact' despite the sell-off in AI stocks,AMZN,Yahoo RSS,positive,0.9278435707092285
+2026-12-05 21:02:08,Microsoft shares fall 2–4% as OpenAI revenue stall and cloud outage weigh - PrimeXBT,MSFT,Google RSS,negative,-0.9674286842346191
+2026-12-07 10:41:02,Microsoft stock just had its worst week since 2020 while the market barely moved. History says what usually comes next.,MSFT,Bing RSS,negative,-0.745108425617218
+2026-12-07 20:25:16,JPMorgan: 'The AI supercycle remains intact' despite the sell-off in AI stocks,MSFT,Yahoo RSS,positive,0.9278435707092285
+2026-12-07 22:39:54,"Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed - Reuters",NVDA,Google RSS,negative,-0.9519369006156921
+2026-12-07 17:21:00,"Retail traders dumped the most stock since 2017 last month, but piled into 2 tech darlings - Business Insider",NVDA,Google RSS,negative,-0.7882815003395081
+2026-12-07 16:33:25,"Nvidia Stock Looks Cheap, Earnings Outlook ‘Exceptionally Strong’ — So Why Did This Investor Back Off? - Benzinga",NVDA,Google RSS,neutral,0.0
+2026-12-03 19:18:00,"Jensen Huang Says He ""Did Not See Clearly Enough."" Is Nvidia Stock Still a Buy? - Nasdaq",NVDA,Google RSS,neutral,0.0
+2026-12-07 00:57:00,"Nvidia's stock hits fresh intraday lows, with most of the selling starting after the end of 'overnight' trading",NVDA,Bing RSS,negative,-0.9653101563453674
+2026-12-08 02:57:57,Why one Nvidia bull keeps less tech than the S&P 500,NVDA,Yahoo RSS,neutral,0.0
+2026-12-08 02:56:42,Asian stocks mostly rise after two-day drop but AI worries linger,NVDA,Yahoo RSS,negative,-0.8934386372566223
+2026-12-07 22:39:54,"Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed - Reuters",TSLA,Google RSS,negative,-0.9519369006156921
+2026-12-08 00:00:00,Elon Musk sends strong signal to Tesla and SpaceX stock investors,TSLA,Yahoo RSS,positive,0.8629024028778076
+2026-12-07 21:18:00,Why Meta’s stock is bucking the tech sector’s weakness and charming investors - MarketWatch,META,Google RSS,neutral,0.0
+2026-12-04 08:00:00,Opinion: Meta Stock Can Retake Its $778 High at 18x Earnings. Its 5-Year Average Is 21x - TIKR.com,META,Google RSS,neutral,0.0
+2026-12-07 13:18:00,Why Meta’s stock is bucking the tech sector’s weakness and charming investors,META,Bing RSS,neutral,0.0
+2026-12-07 18:17:53,Star Tech Investor Gavin Baker’s Top 5 Stock Picks,META,Yahoo RSS,neutral,0.0
+2026-12-07 21:59:00,Great Taste & Strong Ties With Talent: Ted Sarandos Praises Netflix’s New Power Players - Deadline,NFLX,Google RSS,positive,0.7756074070930481
