@@ -1,0 +1,37 @@
+date,headline,ticker,source,sentiment_label,compound
+2026-12-06 10:30:00,"Nvidia, Apple, Microsoft: Billionaire Ken Fisher Shrugs Off Rate Hike Fears — These Are the Tech Stocks He’s Betting $45.3 Billion On - TipRanks",AAPL,Google RSS,neutral,0.0
+2026-12-09 01:25:00,"Apple Is Still Hovering Within 3% of an All-Time High Despite the Nasdaq Correction. Here’s How Many Shares You’d Need to Earn $1,000 a Year in Dividends. - Nasdaq",AAPL,Google RSS,neutral,0.0
+2026-12-09 01:05:00,"Apple Is Still Hovering Within 3% of an All-Time High Despite the Nasdaq Correction. Here’s How Many Shares You’d Need to Earn $1,000 a Year in Dividends. - The Motley Fool",AAPL,Google RSS,neutral,0.0
+2026-12-08 12:25:00,Tesla shed $168 billion in market value as SpaceX talks ended. Value stocks are on pace to beat growth by a record margin. - MarketWatch,AAPL,Google RSS,negative,-0.8525034189224243
+2026-12-08 16:01:00,"Apple Is Still Hovering Within 3% of an All-Time High Despite the Nasdaq Correction. Here’s How Many Shares You’d Need to Earn $1,000 a Year in Dividends.",AAPL,Bing RSS,neutral,0.0
+2026-12-08 15:07:22,Macron Says U.S. Tech Giants May Need a “Standard Oil” Breakup. That’s a Warning for Alphabet and Meta - TIKR.com,GOOGL,Google RSS,neutral,0.0
+2026-12-08 20:04:42,AI stock sentiment shift may increase volatility risk for Alphabet as investors weigh sector outlook - Traders Union,GOOGL,Google RSS,negative,-0.7427891492843628
+2026-12-08 23:12:00,Synopsys Reports Strong Demand for Its AI Chip Design Tools,GOOGL,Yahoo RSS,positive,0.9479151964187622
+2026-12-07 19:25:00,My Top 5 Stocks to Buy Before 2026 Ends - Nasdaq,AMZN,Google RSS,neutral,0.0
+2026-12-08 13:00:02,Why 1 Billionaire Investor Has Nearly 50% of His Portfolio in These 4 Stocks - The Motley Fool,AMZN,Google RSS,neutral,0.0
+2026-12-08 23:12:00,Synopsys Reports Strong Demand for Its AI Chip Design Tools,AMZN,Yahoo RSS,positive,0.9479151964187622
+2026-12-09 01:39:49,"US Stock Trends (December 9): Microsoft Rises Nearly 4%, Cybersecurity Stocks Rebound in Unison, Nvidia Drops for Fifth… - 深潮TechFlow",MSFT,Google RSS,negative,-0.9554389715194702
+2026-12-08 20:30:37,"Top Analyst Reports for Microsoft, McDonald's & Parker-Hannifin - Zacks Investment Research",MSFT,Google RSS,neutral,0.0
+2026-12-05 23:36:00,"Microsoft Stock Drop: Why MSFT Is Falling, What It Means",MSFT,Bing RSS,negative,-0.7175575494766235
+2026-12-09 01:41:38,Top 3 AI Stocks With Revenue Growth Up To 21%,MSFT,Yahoo RSS,positive,0.9269559383392334
+2026-12-09 00:07:38,Anthony Pompliano Challenges Nvidia and Microsoft Investors Who See No Value in Bitcoin,MSFT,Yahoo RSS,negative,-0.5973909497261047
+2026-12-09 01:25:02,"Apple Is Still Hovering Within 3% of an All-Time High Despite the Nasdaq Correction. Here’s How Many Shares You’d Need to Earn $1,000 a Year in Dividends.",MSFT,Yahoo RSS,neutral,0.0
+2026-12-08 23:12:00,Synopsys Reports Strong Demand for Its AI Chip Design Tools,MSFT,Yahoo RSS,positive,0.9479151964187622
+2026-12-09 00:54:00,"Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead - Investor's Business Daily",NVDA,Google RSS,neutral,0.0
+2026-12-08 19:41:00,Prediction: This Is What Nvidia Stock Will Do Over the Next 5 Years Based on Its $390 Billion in Supply Commitments - Nasdaq,NVDA,Google RSS,neutral,0.0
+2026-12-08 19:21:01,Prediction: This Is What Nvidia Stock Will Do Over the Next 5 Years Based on Its $390 Billion in Supply Commitments - The Motley Fool,NVDA,Google RSS,neutral,0.0
+2026-12-03 19:18:00,"Jensen Huang Says He ""Did Not See Clearly Enough."" Is Nvidia Stock Still a Buy? - Nasdaq",NVDA,Google RSS,neutral,0.0
+2026-12-08 11:21:00,Prediction: This Is What Nvidia Stock Will Do Over the Next 5 Years Based on Its $390 Billion in Supply Commitments,NVDA,Bing RSS,neutral,0.0
+2026-12-08 13:08:00,"Nvidia stock wavers after 4-day losing streak as Trump defends company, chip sector attempts rebound",NVDA,Bing RSS,negative,-0.9060766696929932
+2026-12-09 02:14:12,Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead,NVDA,Yahoo RSS,negative,-0.8693573474884033
+2026-12-09 01:35:10,"S&P 500, Nasdaq, Dow Stage Mild Comeback As Investors Brace For Fed Decision — NVDA, ANT, TSLA, LULU In Focus",NVDA,Yahoo RSS,neutral,0.0
+2026-12-09 01:25:02,"Apple Is Still Hovering Within 3% of an All-Time High Despite the Nasdaq Correction. Here’s How Many Shares You’d Need to Earn $1,000 a Year in Dividends.",NVDA,Yahoo RSS,neutral,0.0
+2026-12-09 00:07:38,Anthony Pompliano Challenges Nvidia and Microsoft Investors Who See No Value in Bitcoin,NVDA,Yahoo RSS,negative,-0.5973909497261047
+2026-12-08 14:35:00,Tesla China Retail Sales Rebound 519% In November; Shares Continue To Tumble - Investor's Business Daily,TSLA,Google RSS,negative,-0.945361316204071
+2026-12-08 16:33:06,Tesla stock falls after SpaceX merger cancellation triggers downgrade - Investing.com,TSLA,Google RSS,negative,-0.9297446608543396
+2026-12-09 01:35:10,"S&P 500, Nasdaq, Dow Stage Mild Comeback As Investors Brace For Fed Decision — NVDA, ANT, TSLA, LULU In Focus",TSLA,Yahoo RSS,neutral,0.0
+2026-12-08 21:39:36,Stock Market Today: Dow's Gains Exceed 300 Points; Cybersecurity Companies Flying High,TSLA,Yahoo RSS,positive,0.8502392172813416
+2026-12-09 02:14:12,Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead,TSLA,Yahoo RSS,negative,-0.8693573474884033
+2026-12-08 23:12:00,Synopsys Reports Strong Demand for Its AI Chip Design Tools,META,Yahoo RSS,positive,0.9479151964187622
+2026-12-07 21:59:00,Great Taste & Strong Ties With Talent: Ted Sarandos Praises Netflix’s New Power Players - Deadline,NFLX,Google RSS,positive,0.7756075263023376
+2026-12-08 22:16:00,"Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",NVDA,MarketWatch Top,negative,-0.5446580648422241
