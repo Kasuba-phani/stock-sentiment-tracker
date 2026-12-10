@@ -5,26 +5,49 @@ date,headline,ticker,source,sentiment_label,compound
 2026-12-09 18:10:00,Apple Stock Hovers Near Record High as Investors Weigh Booming iPhone Sales Against Rising Memory Chip Costs,AAPL,Bing RSS,positive,0.7141916751861572
 2026-12-09 12:27:35,Why Is Broadcom Stock Falling Wednesday? - Benzinga,GOOGL,Google RSS,negative,-0.9280008673667908
 2026-12-07 19:25:00,My Top 5 Stocks to Buy Before 2026 Ends - Nasdaq,AMZN,Google RSS,neutral,0.0
-2026-12-09 16:36:18,"Microsoft shares fall as Cleveland Research highlights Microsoft 365, Copilot concerns (MSFT:NASDAQ) - Seeking Alpha",MSFT,Google RSS,negative,-0.9273592233657837
+2026-12-09 16:36:18,"Microsoft shares fall as Cleveland Research highlights Microsoft 365, Copilot concerns (MSFT:NASDAQ) - Seeking Alpha",MSFT,Google RSS,negative,-0.9273592233657836
 2026-12-09 18:59:07,Microsoft shares fell 4%: Cleveland Research reported issues with Copilot and 365 - Oninvest,MSFT,Google RSS,negative,-0.971581757068634
 2026-12-09 14:04:14,"Microsoft Turned $1,000 Into $8,049 in 10 Years, Even After Falling 14% Since November - TIKR.com",MSFT,Google RSS,negative,-0.7773890495300293
 2026-12-09 12:04:32,"Microsoft Lifts Stocks, Urges Congress To Pass Sweeping AI Safety Laws; Fed Expected To Raise Interest Rates - Benzinga",MSFT,Google RSS,positive,0.5596293210983276
-2026-12-09 14:13:33,Microsoft stock volatility rises as traders watch for breakout or deeper pullback: weekly analysis - Traders Union,MSFT,Google RSS,negative,-0.48338404297828674
+2026-12-09 14:13:33,Microsoft stock volatility rises as traders watch for breakout or deeper pullback: weekly analysis - Traders Union,MSFT,Google RSS,negative,-0.4833840429782867
 2026-12-09 14:38:00,Microsoft’s stock is having its worst day since February. Here’s why.,MSFT,Bing RSS,negative,-0.9158905148506165
 2026-12-05 23:36:00,"Microsoft Stock Drop: Why MSFT Is Falling, What It Means",MSFT,Bing RSS,negative,-0.7175576090812683
 2026-12-09 22:01:02,"Stock Market Today, Dec. 9: Nasdaq Gains as Micron Soars 11% Despite Fed's Warning of More Rate Hikes",MSFT,Yahoo RSS,positive,0.9151126742362976
 2026-12-09 21:36:02,"AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",MSFT,Yahoo RSS,positive,0.7336930632591248
-2026-12-09 20:26:00,Major U.S. Stock Indexes Fall; Fed’s Warsh Defends Rate Increase - WSJ,NVDA,Google RSS,negative,-0.9492756128311157
+2026-12-09 20:26:00,Major U.S. Stock Indexes Fall; Fed’s Warsh Defends Rate Increase - WSJ,NVDA,Google RSS,negative,-0.9492756128311156
 2026-12-10 03:29:00,"Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses - Investor's Business Daily",NVDA,Google RSS,negative,-0.5773445963859558
 2026-12-08 19:41:00,Prediction: This Is What Nvidia Stock Will Do Over the Next 5 Years Based on Its $390 Billion in Supply Commitments - Nasdaq,NVDA,Google RSS,neutral,0.0
-2026-12-09 11:14:03,NVIDIA Stock Is Falling Wednesday: What's Going On? - Benzinga,NVDA,Google RSS,negative,-0.9586858153343201
+2026-12-09 11:14:03,NVIDIA Stock Is Falling Wednesday: What's Going On? - Benzinga,NVDA,Google RSS,negative,-0.95868581533432
 2026-12-08 19:21:01,Prediction: This Is What Nvidia Stock Will Do Over the Next 5 Years Based on Its $390 Billion in Supply Commitments - The Motley Fool,NVDA,Google RSS,neutral,0.0
 2026-12-10 04:24:57,"Nasdaq, Dow, S&P 500 Futures Slip As Fed Delivers Rate Hike, CPI Looms — RIVN, ADBE, NOW, AVGO Stocks In Focus",NVDA,Yahoo RSS,negative,-0.8833503723144531
 2026-12-10 04:21:27,Asia stocks rise as tech shares rebound; Fed’s hawkish outlook in focus,NVDA,Yahoo RSS,positive,0.4745018482208252
 2026-12-10 04:08:54,"Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",NVDA,Yahoo RSS,negative,-0.617051899433136
 2026-12-10 04:29:05,Asian stocks climb and US futures fall after the Fed hikes rates,NVDA,Yahoo RSS,negative,-0.9270329475402832
-2026-12-08 14:35:00,Tesla China Retail Sales Rebound 519% In November; Shares Continue To Tumble - Investor's Business Daily,TSLA,Google RSS,negative,-0.9453611969947815
+2026-12-08 14:35:00,Tesla China Retail Sales Rebound 519% In November; Shares Continue To Tumble - Investor's Business Daily,TSLA,Google RSS,negative,-0.9453611969947816
 2026-12-07 21:18:00,Why Meta’s stock is bucking the tech sector’s weakness and charming investors - MarketWatch,META,Google RSS,neutral,0.0
 2026-12-08 09:26:27,Meta's stock rose despite a sell-off in the tech sector. What attracted investors? - Oninvest,META,Google RSS,neutral,0.0
 2026-12-08 15:39:00,Meta stock gains for second consecutive session: what is driving the surge? - Invezz,META,Google RSS,neutral,0.0
 2026-12-07 21:59:00,Great Taste & Strong Ties With Talent: Ted Sarandos Praises Netflix’s New Power Players - Deadline,NFLX,Google RSS,positive,0.7756074070930481
+2026-12-10 08:34:25,Apple And GTA 6 Maker Take-Two Are Among This Analyst’s December Stocks To Sell — Here’s Why - TradingView,AAPL,Google RSS,neutral,0.0
+2026-12-10 19:52:40,"Dow plunges over 1,500 points as investors reassess AI spending, Fed rate outlook",AAPL,Yahoo RSS,negative,-0.8130308389663696
+2026-12-10 18:36:38,"Dow Jones Massive 1,300 Point Drop Led by Microsoft, Nvidia, Alphabet - Benzinga",GOOGL,Google RSS,negative,-0.9650790691375732
+2026-12-10 14:20:10,Marvell Technology Stock Is Falling Thursday: What's Going On? - Benzinga,GOOGL,Google RSS,negative,-0.9613826870918274
+2026-12-10 22:23:51,Amazon’s Cloud Demand Is Strong. Here’s Why One Analyst Thinks It Could Get Even Stronger - TipRanks,AMZN,Google RSS,neutral,0.0
+2026-12-10 21:45:00,"Jabil poised to beat first-quarter estimates and raise 2027 outlook, UBS says",AMZN,Yahoo RSS,positive,0.9470055103302002
+2026-12-10 19:52:40,"Dow plunges over 1,500 points as investors reassess AI spending, Fed rate outlook",AMZN,Yahoo RSS,negative,-0.8130308389663696
+2026-12-10 14:40:49,Microsoft Stock Could Be Poised for a Strong Comeback in 2027 - The Globe and Mail,MSFT,Google RSS,positive,0.698478639125824
+2026-12-10 14:17:00,Microsoft Stock Could Be Poised for a Strong Comeback in 2027 - 24/7 Wall St.,MSFT,Google RSS,positive,0.9087892174720764
+2026-12-10 18:36:38,"Dow Jones Massive 1,300 Point Drop Led by Microsoft, Nvidia, Alphabet - Benzinga",MSFT,Google RSS,negative,-0.9650790691375732
+2026-12-10 20:41:41,MSFT Stock Breaks $450 as Microsoft Dividend Yield Trails Treasury Bonds while AI Costs Rise - FXLeaders,MSFT,Google RSS,negative,-0.6822642087936401
+2026-12-10 06:17:00,Microsoft Stock Could Be Poised for a Strong Comeback in 2027,MSFT,Bing RSS,positive,0.9224172234535217
+2026-12-09 14:38:00,Microsoft’s stock just had its worst day since June. Here’s why.,MSFT,Bing RSS,negative,-0.8712218403816223
+2026-12-10 19:52:40,"Dow plunges over 1,500 points as investors reassess AI spending, Fed rate outlook",MSFT,Yahoo RSS,negative,-0.8130308389663696
+2026-12-10 12:59:00,"Dow Jones Futures Fall After Nvidia 10-Q Filing, Strong Broadcom Earnings; CPI Inflation Due - Investor's Business Daily",NVDA,Google RSS,negative,-0.9297821521759033
+2026-12-10 21:52:00,Dow Jones Futures: Market Dives In Ugly Day Two Fed Reaction; Nvidia Nears Lows As Recent Buys Buckle - Investor's Business Daily,NVDA,Google RSS,negative,-0.9361549019813538
+2026-12-10 21:46:52,"Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",NVDA,Google RSS,negative,-0.8612744212150574
+2026-12-10 14:59:43,"Tesla stock rebounds on analyst support, FSD optimism - StreetInsider",TSLA,Google RSS,positive,0.6348195672035217
+2026-12-10 14:41:00,"Tesla stock extends losing streak, despite an assist from battery storage",TSLA,Bing RSS,negative,-0.9260448813438416
+2026-12-10 21:06:48,"Tesla Turned $1,000 Into $28,738 in 10 Years, Even After Falling 30% Since Last December",TSLA,Yahoo RSS,positive,0.6910401582717896
+2026-12-08 02:34:00,Meta stock gains for second consecutive session: what is driving the surge?,META,Bing RSS,neutral,0.0
+2026-12-10 21:40:59,Oklo Sinks 7% as Hot Inflation and a Fed Hike Hit Rate-Sensitive Nuclear Stocks,META,Yahoo RSS,negative,-0.9575265645980835
+2026-12-07 06:00:00,Great Taste & Strong Ties With Talent: Ted Sarandos Praises Netflix’s New Power Players,NFLX,Bing RSS,positive,0.8393982648849487
