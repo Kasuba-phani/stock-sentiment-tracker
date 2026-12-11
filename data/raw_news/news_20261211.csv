@@ -1,0 +1,24 @@
+date,headline,ticker,source,sentiment_label,compound
+2026-12-10 08:34:25,Apple And GTA 6 Maker Take-Two Are Among This Analyst’s December Stocks To Sell — Here’s Why - TradingView,AAPL,Google RSS,neutral,0.0
+2026-12-09 01:25:00,"Apple Is Still Hovering Within 3% of an All-Time High Despite the Nasdaq Correction. Here’s How Many Shares You’d Need to Earn $1,000 a Year in Dividends. - Nasdaq",AAPL,Google RSS,neutral,0.0
+2026-12-09 01:05:00,"Apple Is Still Hovering Within 3% of an All-Time High Despite the Nasdaq Correction. Here’s How Many Shares You’d Need to Earn $1,000 a Year in Dividends. - The Motley Fool",AAPL,Google RSS,neutral,0.0
+2026-12-10 18:36:38,"Dow Jones Massive 1,300 Point Drop Led by Microsoft, Nvidia, Alphabet - Benzinga",GOOGL,Google RSS,negative,-0.9650790691375732
+2026-12-09 16:36:18,"Microsoft shares fall as Cleveland Research highlights Microsoft 365, Copilot concerns (MSFT:NASDAQ) - Seeking Alpha",MSFT,Google RSS,negative,-0.9273595809936523
+2026-12-10 14:17:00,Microsoft Stock Could Be Poised for a Strong Comeback in 2027 - 24/7 Wall St.,MSFT,Google RSS,positive,0.9087892174720764
+2026-12-10 14:40:49,Microsoft Stock Could Be Poised for a Strong Comeback in 2027 - The Globe and Mail,MSFT,Google RSS,positive,0.698478639125824
+2026-12-09 18:59:07,Microsoft shares fell 4%: Cleveland Research reported issues with Copilot and 365 - Oninvest,MSFT,Google RSS,negative,-0.971581757068634
+2026-12-09 14:38:00,Microsoft’s stock just had its worst day since June. Here’s why.,MSFT,Bing RSS,negative,-0.8712218403816223
+2026-12-10 06:17:00,Microsoft Stock Could Be Poised for a Strong Comeback in 2027,MSFT,Bing RSS,positive,0.9224172234535217
+2026-12-05 23:36:00,"Microsoft Stock Drop: Why MSFT Is Falling, What It Means",MSFT,Bing RSS,negative,-0.7175577878952026
+2026-12-11 12:21:47,"Blame “the Computer Software Line Item” for the Fed’s Hike, per Bloomberg Economics. AI Is Now Inflationary",MSFT,Yahoo RSS,negative,-0.7053583264350891
+2026-12-08 19:41:00,Prediction: This Is What Nvidia Stock Will Do Over the Next 5 Years Based on Its $390 Billion in Supply Commitments - Nasdaq,NVDA,Google RSS,neutral,0.0
+2026-12-10 22:41:00,2 No-Brainer Growth Stocks To Buy for 2027 No Matter What Happens With AI - Nasdaq,NVDA,Google RSS,neutral,0.0
+2026-12-09 11:14:03,NVIDIA Stock Is Falling Wednesday: What's Going On? - Benzinga,NVDA,Google RSS,negative,-0.9586858153343201
+2026-12-11 13:44:15,Dell Shares Fall 5% as Nvidia Plans Changes to AI Infrastructure Supply Model,NVDA,Yahoo RSS,negative,-0.9627733826637268
+2026-12-11 14:10:26,Analyst predicts AI stock sell-off won’t end until mid-2027. Here’s why,NVDA,Yahoo RSS,neutral,0.0
+2026-12-11 00:56:15,"Tesla Turned $1,000 Into $28,738 in 10 Years, Even After Falling 30% Since Last December - TIKR.com",TSLA,Google RSS,negative,-0.8738104104995728
+2026-12-07 21:18:00,Why Meta’s stock is bucking the tech sector’s weakness and charming investors - MarketWatch,META,Google RSS,neutral,0.0
+2026-12-08 09:26:27,Meta's stock rose despite a sell-off in the tech sector. What attracted investors? - Oninvest,META,Google RSS,neutral,0.0
+2026-12-08 15:39:00,Meta stock gains for second consecutive session: what is driving the surge? - Invezz,META,Google RSS,neutral,0.0
+2026-12-11 08:03:12,Netflix stock price target cut to $75 by Bernstein SocGen on growth outlook - Investing.com,NFLX,Google RSS,neutral,0.0
+2026-12-07 21:59:00,Great Taste & Strong Ties With Talent: Ted Sarandos Praises Netflix’s New Power Players - Deadline,NFLX,Google RSS,positive,0.7756071090698242
