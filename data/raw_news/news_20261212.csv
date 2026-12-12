@@ -1,0 +1,28 @@
+date,headline,ticker,source,sentiment_label,compound
+2026-12-10 08:34:25,Apple And GTA 6 Maker Take-Two Are Among This Analyst’s December Stocks To Sell — Here’s Why - TradingView,AAPL,Google RSS,neutral,0.0
+2026-12-11 17:44:00,Apple Stock Slips Again After Thursday Selloff as Wall Street Weighs Fed Rate Hike and Sticky Inflation Data,AAPL,Bing RSS,negative,-0.9430806636810303
+2026-12-11 17:50:59,"‘Not So Fast,’ Says Top Investor About Alphabet Stock - TipRanks",GOOGL,Google RSS,neutral,0.0
+2026-12-10 18:36:38,"Dow Jones Massive 1,300 Point Drop Led by Microsoft, Nvidia, Alphabet - Benzinga",GOOGL,Google RSS,negative,-0.9650790691375732
+2026-12-11 09:50:00,"‘Not So Fast,’ Says Top Investor About Alphabet Stock",GOOGL,Bing RSS,neutral,0.0
+2026-12-10 14:40:49,Microsoft Stock Could Be Poised for a Strong Comeback in 2027 - The Globe and Mail,MSFT,Google RSS,positive,0.6984787583351135
+2026-12-11 16:33:52,Michael Mauboussin on AI: “We’re Talking 50% Higher Growth Rates” Than Ever Before. Can Microsoft and Alphabet Deliver? - TIKR.com,MSFT,Google RSS,positive,0.7433626651763916
+2026-12-11 14:05:00,4 Cloud Computing Stocks Likely to Gain From Inherent Growth Potential - Nasdaq,MSFT,Google RSS,positive,0.9356902241706848
+2026-12-09 18:59:07,Microsoft shares fell 4%: Cleveland Research reported issues with Copilot and 365 - Oninvest,MSFT,Google RSS,negative,-0.971581757068634
+2026-12-09 14:38:00,Microsoft’s stock just had its worst day since June. Here’s why.,MSFT,Bing RSS,negative,-0.8712218999862671
+2026-12-10 06:17:00,Microsoft Stock Could Be Poised for a Strong Comeback in 2027,MSFT,Bing RSS,positive,0.9224172234535217
+2026-12-05 23:36:00,"Microsoft Stock Drop: Why MSFT Is Falling, What It Means",MSFT,Bing RSS,negative,-0.7175575494766235
+2026-12-11 07:31:00,"Nvidia Stock Is Down 47% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028. - Nasdaq",NVDA,Google RSS,negative,-0.9518972635269165
+2026-12-08 19:41:00,Prediction: This Is What Nvidia Stock Will Do Over the Next 5 Years Based on Its $390 Billion in Supply Commitments - Nasdaq,NVDA,Google RSS,neutral,0.0
+2026-12-11 15:43:00,"Oil Prices, Energy Stocks, Nvidia | December 11 Barron’s Daily - Barron's",NVDA,Google RSS,neutral,0.0
+2026-12-09 11:14:03,NVIDIA Stock Is Falling Wednesday: What's Going On? - Benzinga,NVDA,Google RSS,negative,-0.9586858153343201
+2026-12-11 23:52:32,"Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",NVDA,Yahoo RSS,positive,0.8983166217803955
+2026-12-12 04:54:00,"Why is Uber stock down? A Wells Fargo downgrade over Tesla and Waymo robotaxis, and a seventh straight loss - Nacionale",TSLA,Google RSS,negative,-0.9677849411964417
+2026-12-10 14:59:43,"Tesla stock rebounds on analyst support, FSD optimism - StreetInsider",TSLA,Google RSS,positive,0.6348232626914978
+2026-12-12 03:41:00,Ugly Week Despite Friday's Tech Bounce; 7 Stocks To Watch - Investor's Business Daily,META,Google RSS,neutral,0.0
+2026-12-07 21:18:00,Why Meta’s stock is bucking the tech sector’s weakness and charming investors - MarketWatch,META,Google RSS,neutral,0.0
+2026-12-08 15:34:18,Meta stock gains for second consecutive session: what is driving the surge? - TradingView,META,Google RSS,neutral,0.0
+2026-12-08 15:39:00,Meta stock gains for second consecutive session: what is driving the surge? - Invezz,META,Google RSS,neutral,0.0
+2026-12-11 17:55:29,Can New Independence and Supply Chain Investment Unlock Honeywell Aerospace’s (HONA) Growth?,META,Yahoo RSS,positive,0.7817127704620361
+2026-12-11 18:50:47,"“We’ve Passed Peak Incremental Demand Acceleration” for AI, per an Investor on Bloomberg. Nvidia’s Best Growth Is Behind It",META,Yahoo RSS,positive,0.855743408203125
+2026-12-11 23:52:32,"Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",META,Yahoo RSS,positive,0.8983166217803955
+2026-12-11 08:03:12,Netflix stock price target cut to $75 by Bernstein SocGen on growth outlook - Investing.com,NFLX,Google RSS,neutral,0.0
