@@ -1,6 +1,6 @@
 date,headline,ticker,source,sentiment_label,compound
 2026-12-10 08:34:25,Apple And GTA 6 Maker Take-Two Are Among This Analyst’s December Stocks To Sell — Here’s Why - TradingView,AAPL,Google RSS,neutral,0.0
-2026-12-11 17:44:00,Apple Stock Slips Again After Thursday Selloff as Wall Street Weighs Fed Rate Hike and Sticky Inflation Data,AAPL,Bing RSS,negative,-0.9430806636810303
+2026-12-11 17:44:00,Apple Stock Slips Again After Thursday Selloff as Wall Street Weighs Fed Rate Hike and Sticky Inflation Data,AAPL,Bing RSS,negative,-0.9430806636810304
 2026-12-11 17:50:59,"‘Not So Fast,’ Says Top Investor About Alphabet Stock - TipRanks",GOOGL,Google RSS,neutral,0.0
 2026-12-10 18:36:38,"Dow Jones Massive 1,300 Point Drop Led by Microsoft, Nvidia, Alphabet - Benzinga",GOOGL,Google RSS,negative,-0.9650790691375732
 2026-12-11 09:50:00,"‘Not So Fast,’ Says Top Investor About Alphabet Stock",GOOGL,Bing RSS,neutral,0.0
@@ -9,12 +9,12 @@ date,headline,ticker,source,sentiment_label,compound
 2026-12-11 14:05:00,4 Cloud Computing Stocks Likely to Gain From Inherent Growth Potential - Nasdaq,MSFT,Google RSS,positive,0.9356902241706848
 2026-12-09 18:59:07,Microsoft shares fell 4%: Cleveland Research reported issues with Copilot and 365 - Oninvest,MSFT,Google RSS,negative,-0.971581757068634
 2026-12-09 14:38:00,Microsoft’s stock just had its worst day since June. Here’s why.,MSFT,Bing RSS,negative,-0.8712218999862671
-2026-12-10 06:17:00,Microsoft Stock Could Be Poised for a Strong Comeback in 2027,MSFT,Bing RSS,positive,0.9224172234535217
+2026-12-10 06:17:00,Microsoft Stock Could Be Poised for a Strong Comeback in 2027,MSFT,Bing RSS,positive,0.9224172234535216
 2026-12-05 23:36:00,"Microsoft Stock Drop: Why MSFT Is Falling, What It Means",MSFT,Bing RSS,negative,-0.7175575494766235
-2026-12-11 07:31:00,"Nvidia Stock Is Down 47% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028. - Nasdaq",NVDA,Google RSS,negative,-0.9518972635269165
+2026-12-11 07:31:00,"Nvidia Stock Is Down 47% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028. - Nasdaq",NVDA,Google RSS,negative,-0.9518972635269164
 2026-12-08 19:41:00,Prediction: This Is What Nvidia Stock Will Do Over the Next 5 Years Based on Its $390 Billion in Supply Commitments - Nasdaq,NVDA,Google RSS,neutral,0.0
 2026-12-11 15:43:00,"Oil Prices, Energy Stocks, Nvidia | December 11 Barron’s Daily - Barron's",NVDA,Google RSS,neutral,0.0
-2026-12-09 11:14:03,NVIDIA Stock Is Falling Wednesday: What's Going On? - Benzinga,NVDA,Google RSS,negative,-0.9586858153343201
+2026-12-09 11:14:03,NVIDIA Stock Is Falling Wednesday: What's Going On? - Benzinga,NVDA,Google RSS,negative,-0.95868581533432
 2026-12-11 23:52:32,"Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",NVDA,Yahoo RSS,positive,0.8983166217803955
 2026-12-12 04:54:00,"Why is Uber stock down? A Wells Fargo downgrade over Tesla and Waymo robotaxis, and a seventh straight loss - Nacionale",TSLA,Google RSS,negative,-0.9677849411964417
 2026-12-10 14:59:43,"Tesla stock rebounds on analyst support, FSD optimism - StreetInsider",TSLA,Google RSS,positive,0.6348232626914978
@@ -26,3 +26,17 @@ date,headline,ticker,source,sentiment_label,compound
 2026-12-11 18:50:47,"“We’ve Passed Peak Incremental Demand Acceleration” for AI, per an Investor on Bloomberg. Nvidia’s Best Growth Is Behind It",META,Yahoo RSS,positive,0.855743408203125
 2026-12-11 23:52:32,"Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",META,Yahoo RSS,positive,0.8983166217803955
 2026-12-11 08:03:12,Netflix stock price target cut to $75 by Bernstein SocGen on growth outlook - Investing.com,NFLX,Google RSS,neutral,0.0
+2026-12-12 17:06:21,"Gemini “Has Reached More Retail Consumers” Than Any Other Model, per Sebastian Mallaby. OpenAI Can’t Match Alphabet’s Reach",AAPL,Yahoo RSS,neutral,0.0
+2026-12-12 17:13:17,"Gemini “Has Reached More Retail Consumers” Than Any Other Model, per Sebastian Mallaby. OpenAI Can’t Match Alphabet’s Reach - TIKR.com",GOOGL,Google RSS,neutral,0.0
+2026-12-12 13:02:07,"Seeking Alpha contributor downgrades Microsoft, citing pressure from Alphabet and Anthropic - PrimeXBT",GOOGL,Google RSS,negative,-0.9603596329689026
+2026-12-12 17:06:21,"Gemini “Has Reached More Retail Consumers” Than Any Other Model, per Sebastian Mallaby. OpenAI Can’t Match Alphabet’s Reach",GOOGL,Yahoo RSS,neutral,0.0
+2026-12-09 16:36:18,"Microsoft shares fall as Cleveland Research highlights Microsoft 365, Copilot concerns (MSFT:NASDAQ) - Seeking Alpha",MSFT,Google RSS,negative,-0.9273595809936523
+2026-12-12 17:13:17,There “Wasn’t Supposed to Be Any Interest Rate Sensitivity” to AI Spending. A Fed Hike Could Say Otherwise for Microsoft - TIKR.com,MSFT,Google RSS,neutral,0.0
+2026-12-12 15:21:19,There “Wasn’t Supposed to Be Any Interest Rate Sensitivity” to AI Spending. A Fed Hike Could Say Otherwise for Microsoft,MSFT,Yahoo RSS,neutral,0.0
+2026-12-12 17:13:00,Wedbush sends a blunt signal to Nvidia stock investors - TheStreet,NVDA,Google RSS,negative,-0.6861457824707031
+2026-12-12 09:13:00,Wedbush sends a blunt signal to Nvidia stock investors,NVDA,Bing RSS,negative,-0.8075653910636902
+2026-12-12 12:05:35,Tesla’s Chip Fab Targets a First Test Chip “Around June.” Volume Production Still Waits for Late 2028,TSLA,Yahoo RSS,neutral,0.0
+2026-12-12 21:39:00,"Dow Jones Futures: Market Damaged With Oracle, Micron Due; Anthropic, Meta Lead 7 Strong Stocks - Investor's Business Daily",META,Google RSS,neutral,0.0
+2026-12-08 09:26:27,Meta's stock rose despite a sell-off in the tech sector. What attracted investors? - Oninvest,META,Google RSS,neutral,0.0
+2026-12-12 15:21:19,There “Wasn’t Supposed to Be Any Interest Rate Sensitivity” to AI Spending. A Fed Hike Could Say Otherwise for Microsoft,META,Yahoo RSS,neutral,0.0
+2026-12-12 18:34:21,"Dow Jones Futures: Market Damaged With Oracle, Micron Due; Anthropic, Meta Lead 7 Strong Stocks",META,Yahoo RSS,positive,0.7498003244400024
