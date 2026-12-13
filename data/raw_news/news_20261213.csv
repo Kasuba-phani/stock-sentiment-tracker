@@ -1,0 +1,22 @@
+date,headline,ticker,source,sentiment_label,compound
+2026-12-12 17:06:21,"Gemini “Has Reached More Retail Consumers” Than Any Other Model, per Sebastian Mallaby. OpenAI Can’t Match Alphabet’s Reach",AAPL,Yahoo RSS,neutral,0.0
+2026-12-12 17:13:17,"Gemini “Has Reached More Retail Consumers” Than Any Other Model, per Sebastian Mallaby. OpenAI Can’t Match Alphabet’s Reach - TIKR.com",GOOGL,Google RSS,neutral,0.0
+2026-12-12 17:06:21,"Gemini “Has Reached More Retail Consumers” Than Any Other Model, per Sebastian Mallaby. OpenAI Can’t Match Alphabet’s Reach",GOOGL,Yahoo RSS,neutral,0.0
+2026-12-09 16:36:18,"Microsoft shares fall as Cleveland Research highlights Microsoft 365, Copilot concerns (MSFT:NASDAQ) - Seeking Alpha",MSFT,Google RSS,negative,-0.9273593425750732
+2026-12-10 14:40:49,Microsoft Stock Could Be Poised for a Strong Comeback in 2027 - The Globe and Mail,MSFT,Google RSS,positive,0.6984787583351135
+2026-12-12 17:13:17,There “Wasn’t Supposed to Be Any Interest Rate Sensitivity” to AI Spending. A Fed Hike Could Say Otherwise for Microsoft - TIKR.com,MSFT,Google RSS,neutral,0.0
+2026-12-09 18:59:07,Microsoft shares fell 4%: Cleveland Research reported issues with Copilot and 365 - Oninvest,MSFT,Google RSS,negative,-0.971581757068634
+2026-12-09 12:53:00,Microsoft’s stock just had its worst day since June. Here’s why.,MSFT,Bing RSS,negative,-0.8712218999862671
+2026-12-10 06:17:00,Microsoft Stock Could Be Poised for a Strong Comeback in 2027,MSFT,Bing RSS,positive,0.9224172234535217
+2026-12-11 07:31:00,"Nvidia Stock Is Down 47% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028. - Nasdaq",NVDA,Google RSS,negative,-0.9518972635269165
+2026-12-08 19:41:00,Prediction: This Is What Nvidia Stock Will Do Over the Next 5 Years Based on Its $390 Billion in Supply Commitments - Nasdaq,NVDA,Google RSS,neutral,0.0
+2026-12-09 11:14:03,NVIDIA Stock Is Falling Wednesday: What's Going On? - Benzinga,NVDA,Google RSS,negative,-0.9586858153343201
+2026-12-12 09:13:00,Wedbush sends a blunt signal to Nvidia stock investors,NVDA,Bing RSS,negative,-0.8075647354125977
+2026-12-12 04:54:00,"Why is Uber stock down? A Wells Fargo downgrade over Tesla and Waymo robotaxis, and a seventh straight loss - Nacionale",TSLA,Google RSS,negative,-0.9677849411964417
+2026-12-07 21:18:00,Why Meta’s stock is bucking the tech sector’s weakness and charming investors - MarketWatch,META,Google RSS,neutral,0.0
+2026-12-08 15:34:18,Meta stock gains for second consecutive session: what is driving the surge? - TradingView,META,Google RSS,neutral,0.0
+2026-12-11 09:51:07,Meta Platforms (NASDAQ:META): Strong Growth Meets Technical Setup Quality - ChartMill,META,Google RSS,positive,0.9311293959617615
+2026-12-08 15:39:00,Meta stock gains for second consecutive session: what is driving the surge? - Invezz,META,Google RSS,neutral,0.0
+2026-12-12 15:21:19,There “Wasn’t Supposed to Be Any Interest Rate Sensitivity” to AI Spending. A Fed Hike Could Say Otherwise for Microsoft,META,Yahoo RSS,neutral,0.0
+2026-12-12 18:34:21,"Dow Jones Futures: Market Damaged With Oracle, Micron Due; Anthropic, Meta Lead 7 Strong Stocks",META,Yahoo RSS,positive,0.7498023509979248
+2026-12-11 08:03:12,Netflix stock price target cut to $75 by Bernstein SocGen on growth outlook - Investing.com,NFLX,Google RSS,neutral,0.0
