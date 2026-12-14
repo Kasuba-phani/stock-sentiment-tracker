@@ -5,19 +5,33 @@ date,headline,ticker,source,sentiment_label,compound
 2026-12-10 11:46:11,"Amazon stock price target reiterated at $325 by Susquehanna on cloud, AI demand - Investing.com",AMZN,Google RSS,neutral,0.0
 2026-12-13 11:00:02,Microsoft vs. Amazon: Which cloud computing stock will outperform in 2027?,AMZN,Bing RSS,neutral,0.0
 2026-12-13 17:20:49,"“92% of the Earnings Growth” Comes Through 20 Names, per Rick Rieder. Nvidia Carries the Index; Microsoft Pays",AMZN,Yahoo RSS,neutral,0.0
-2026-12-09 16:36:18,"Microsoft shares fall as Cleveland Research highlights Microsoft 365, Copilot concerns (MSFT:NASDAQ) - Seeking Alpha",MSFT,Google RSS,negative,-0.9273595809936523
+2026-12-09 16:36:18,"Microsoft shares fall as Cleveland Research highlights Microsoft 365, Copilot concerns (MSFT:NASDAQ) - Seeking Alpha",MSFT,Google RSS,negative,-0.9273595809936525
 2026-12-14 01:10:54,Microsoft Share Price Rises Despite Admitting Its AI Technology Lags Behind Industry Peers - 36Kr,MSFT,Google RSS,positive,0.6713040471076965
 2026-12-10 14:40:49,Microsoft Stock Could Be Poised for a Strong Comeback in 2027 - The Globe and Mail,MSFT,Google RSS,positive,0.698478639125824
 2026-12-13 22:18:45,"“92% of the Earnings Growth” Comes Through 20 Names, per Rick Rieder. Nvidia Carries the Index; Microsoft Pays - TIKR.com",MSFT,Google RSS,neutral,0.0
 2026-12-12 17:13:17,There “Wasn’t Supposed to Be Any Interest Rate Sensitivity” to AI Spending. A Fed Hike Could Say Otherwise for Microsoft - TIKR.com,MSFT,Google RSS,neutral,0.0
-2026-12-10 06:17:00,Microsoft Stock Could Be Poised for a Strong Comeback in 2027,MSFT,Bing RSS,positive,0.9224172234535217
+2026-12-10 06:17:00,Microsoft Stock Could Be Poised for a Strong Comeback in 2027,MSFT,Bing RSS,positive,0.9224172234535216
 2026-12-13 11:00:02,Microsoft vs. Amazon: Which cloud computing stock will outperform in 2027?,MSFT,Bing RSS,neutral,0.0
 2026-12-13 17:20:49,"“92% of the Earnings Growth” Comes Through 20 Names, per Rick Rieder. Nvidia Carries the Index; Microsoft Pays",MSFT,Yahoo RSS,neutral,0.0
 2026-12-14 03:24:56,"Dow, S&P 500, Nasdaq Futures Climb Overnight After Weekly Loss, Markets Await Key Inflation Data — VKTX, PFG, CCMP, ARM, FLUT Stocks In Focus",NVDA,Yahoo RSS,neutral,0.0
 2026-12-14 02:04:48,"TSLA, GME, NVDA, AVGO, LULU: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",NVDA,Yahoo RSS,neutral,0.0
-2026-12-14 01:40:57,"U.S. stock futures rise as Wall St nurses weekly losses on AI, rate jitters",NVDA,Yahoo RSS,negative,-0.9320405125617981
+2026-12-14 01:40:57,"U.S. stock futures rise as Wall St nurses weekly losses on AI, rate jitters",NVDA,Yahoo RSS,negative,-0.932040512561798
 2026-12-14 02:04:48,"TSLA, GME, NVDA, AVGO, LULU: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",TSLA,Yahoo RSS,neutral,0.0
 2026-12-07 21:18:00,Why Meta’s stock is bucking the tech sector’s weakness and charming investors - MarketWatch,META,Google RSS,neutral,0.0
 2026-12-08 15:34:18,Meta stock gains for second consecutive session: what is driving the surge? - TradingView,META,Google RSS,neutral,0.0
 2026-12-13 17:20:49,"“92% of the Earnings Growth” Comes Through 20 Names, per Rick Rieder. Nvidia Carries the Index; Microsoft Pays",META,Yahoo RSS,neutral,0.0
 2026-12-11 08:03:12,Netflix stock price target cut to $75 by Bernstein SocGen on growth outlook - Investing.com,NFLX,Google RSS,neutral,0.0
+2026-12-14 11:41:02,2 Exceptional Growth Stocks to Buy in December and Hold for 20 Years - The Motley Fool,GOOGL,Google RSS,neutral,0.0
+2026-12-14 12:10:10,2 Exceptional Growth Stocks to Buy in December and Hold for 20 Years - The Globe and Mail,GOOGL,Google RSS,neutral,0.0
+2026-12-14 21:30:00,JPMorgan Picks Its ‘Top 3 Magnificent Seven Stocks’ to Buy for 2027,GOOGL,Yahoo RSS,neutral,0.0
+2026-12-14 21:05:00,"Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion",GOOGL,Yahoo RSS,positive,0.9503867030143738
+2026-12-14 17:50:59,Amazon Stocks Move Higher as Stifel Models 42% AWS Growth for 2027,AMZN,Yahoo RSS,positive,0.9480344653129578
+2026-12-14 21:30:00,JPMorgan Picks Its ‘Top 3 Magnificent Seven Stocks’ to Buy for 2027,AMZN,Yahoo RSS,neutral,0.0
+2026-12-14 20:10:31,"Dow Jones Decliners in Today's US Session: Boeing, Sherwin-Williams, Microsoft and JPMorgan Chase - ChartMill",MSFT,Google RSS,neutral,0.0
+2026-12-14 14:35:00,Anthropic Replaces Microsoft in NYSE MANGoS+ Index - StockTitan,MSFT,Google RSS,neutral,0.0
+2026-12-14 20:13:00,"Microsoft sees strong E7 adoption and improving Azure returns, Jefferies says",MSFT,Yahoo RSS,positive,0.9582970142364502
+2026-12-14 21:18:07,US Equity Markets End Lower Amid Broad Declines,MSFT,Yahoo RSS,negative,-0.9593921899795532
+2026-12-12 09:13:00,Wedbush sends a blunt signal to Nvidia stock investors,NVDA,Bing RSS,negative,-0.8075647354125977
+2026-12-14 16:58:00,"3 Reasons for AI Optimism: Agents, Inflation, Productivity",TSLA,Yahoo RSS,neutral,0.0
+2026-12-14 21:30:00,JPMorgan Picks Its ‘Top 3 Magnificent Seven Stocks’ to Buy for 2027,META,Yahoo RSS,neutral,0.0
+2026-12-14 21:05:00,"Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion",META,Yahoo RSS,positive,0.9503867030143738
