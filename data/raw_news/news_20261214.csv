@@ -1,0 +1,23 @@
+date,headline,ticker,source,sentiment_label,compound
+2026-12-12 17:06:21,"Gemini “Has Reached More Retail Consumers” Than Any Other Model, per Sebastian Mallaby. OpenAI Can’t Match Alphabet’s Reach",AAPL,Yahoo RSS,neutral,0.0
+2026-12-11 17:50:59,"‘Not So Fast,’ Says Top Investor About Alphabet Stock - TipRanks",GOOGL,Google RSS,neutral,0.0
+2026-12-13 17:20:49,"“92% of the Earnings Growth” Comes Through 20 Names, per Rick Rieder. Nvidia Carries the Index; Microsoft Pays",GOOGL,Yahoo RSS,neutral,0.0
+2026-12-10 11:46:11,"Amazon stock price target reiterated at $325 by Susquehanna on cloud, AI demand - Investing.com",AMZN,Google RSS,neutral,0.0
+2026-12-13 11:00:02,Microsoft vs. Amazon: Which cloud computing stock will outperform in 2027?,AMZN,Bing RSS,neutral,0.0
+2026-12-13 17:20:49,"“92% of the Earnings Growth” Comes Through 20 Names, per Rick Rieder. Nvidia Carries the Index; Microsoft Pays",AMZN,Yahoo RSS,neutral,0.0
+2026-12-09 16:36:18,"Microsoft shares fall as Cleveland Research highlights Microsoft 365, Copilot concerns (MSFT:NASDAQ) - Seeking Alpha",MSFT,Google RSS,negative,-0.9273595809936523
+2026-12-14 01:10:54,Microsoft Share Price Rises Despite Admitting Its AI Technology Lags Behind Industry Peers - 36Kr,MSFT,Google RSS,positive,0.6713040471076965
+2026-12-10 14:40:49,Microsoft Stock Could Be Poised for a Strong Comeback in 2027 - The Globe and Mail,MSFT,Google RSS,positive,0.698478639125824
+2026-12-13 22:18:45,"“92% of the Earnings Growth” Comes Through 20 Names, per Rick Rieder. Nvidia Carries the Index; Microsoft Pays - TIKR.com",MSFT,Google RSS,neutral,0.0
+2026-12-12 17:13:17,There “Wasn’t Supposed to Be Any Interest Rate Sensitivity” to AI Spending. A Fed Hike Could Say Otherwise for Microsoft - TIKR.com,MSFT,Google RSS,neutral,0.0
+2026-12-10 06:17:00,Microsoft Stock Could Be Poised for a Strong Comeback in 2027,MSFT,Bing RSS,positive,0.9224172234535217
+2026-12-13 11:00:02,Microsoft vs. Amazon: Which cloud computing stock will outperform in 2027?,MSFT,Bing RSS,neutral,0.0
+2026-12-13 17:20:49,"“92% of the Earnings Growth” Comes Through 20 Names, per Rick Rieder. Nvidia Carries the Index; Microsoft Pays",MSFT,Yahoo RSS,neutral,0.0
+2026-12-14 03:24:56,"Dow, S&P 500, Nasdaq Futures Climb Overnight After Weekly Loss, Markets Await Key Inflation Data — VKTX, PFG, CCMP, ARM, FLUT Stocks In Focus",NVDA,Yahoo RSS,neutral,0.0
+2026-12-14 02:04:48,"TSLA, GME, NVDA, AVGO, LULU: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",NVDA,Yahoo RSS,neutral,0.0
+2026-12-14 01:40:57,"U.S. stock futures rise as Wall St nurses weekly losses on AI, rate jitters",NVDA,Yahoo RSS,negative,-0.9320405125617981
+2026-12-14 02:04:48,"TSLA, GME, NVDA, AVGO, LULU: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",TSLA,Yahoo RSS,neutral,0.0
+2026-12-07 21:18:00,Why Meta’s stock is bucking the tech sector’s weakness and charming investors - MarketWatch,META,Google RSS,neutral,0.0
+2026-12-08 15:34:18,Meta stock gains for second consecutive session: what is driving the surge? - TradingView,META,Google RSS,neutral,0.0
+2026-12-13 17:20:49,"“92% of the Earnings Growth” Comes Through 20 Names, per Rick Rieder. Nvidia Carries the Index; Microsoft Pays",META,Yahoo RSS,neutral,0.0
+2026-12-11 08:03:12,Netflix stock price target cut to $75 by Bernstein SocGen on growth outlook - Investing.com,NFLX,Google RSS,neutral,0.0
