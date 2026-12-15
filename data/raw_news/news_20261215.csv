@@ -1,0 +1,23 @@
+date,headline,ticker,source,sentiment_label,compound
+2026-12-14 20:57:05,"Apple stock outlook for 2027: overvalued at current price, analysts see limited upside - Investing.com",AAPL,Google RSS,neutral,0.0
+2026-12-15 15:14:05,Apple Stock (AAPL) Falls Despite ‘New Chapter’ in $600B U.S. Manufacturing Push - TipRanks,AAPL,Google RSS,negative,-0.9668092131614685
+2026-12-15 03:38:22,"Citi raised its price target for Apple (AAPL.US) to $400, citing resilient iPhone demand and expectations that the stock will continue to outperform through 2027. - Moomoo",AAPL,Google RSS,positive,0.9306559562683105
+2026-12-15 07:14:00,Apple Stock (AAPL) Falls Despite ‘New Chapter’ in $600B U.S. Manufacturing Push,AAPL,Bing RSS,negative,-0.9672214388847351
+2026-12-14 12:01:00,2 Exceptional Growth Stocks to Buy in December and Hold for 20 Years - Nasdaq,GOOGL,Google RSS,neutral,0.0
+2026-12-15 15:46:53,Large parcel carriers hit Cyber Week record for on-time delivery,AMZN,Yahoo RSS,positive,0.8965625762939453
+2026-12-09 16:36:18,"Microsoft shares fall as Cleveland Research highlights Microsoft 365, Copilot concerns (MSFT:NASDAQ) - Seeking Alpha",MSFT,Google RSS,negative,-0.9273595809936523
+2026-12-10 14:17:00,Microsoft Stock Could Be Poised for a Strong Comeback in 2027 - 24/7 Wall St.,MSFT,Google RSS,positive,0.9087892174720764
+2026-12-10 15:40:49,Microsoft Stock Could Be Poised for a Strong Comeback in 2027 - The Globe and Mail,MSFT,Google RSS,positive,0.698478639125824
+2026-12-14 21:47:02,Microsoft stock just fell 20% from its record high for the 15th time since 1986. History says what came next.,MSFT,Bing RSS,negative,-0.9457947015762329
+2026-12-10 06:17:00,Microsoft Stock Could Be Poised for a Strong Comeback in 2027,MSFT,Bing RSS,positive,0.9224172234535217
+2026-12-15 14:15:37,"European shares retreat, US futures attempt rebound ahead of inflation data - Reuters",NVDA,Google RSS,negative,-0.8654070496559143
+2026-12-11 07:31:00,"Nvidia Stock Is Down 47% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028. - Nasdaq",NVDA,Google RSS,negative,-0.9518972635269165
+2026-12-15 08:20:00,"Nvidia stock sinks 2%, on pace for lowest close since May 2025",NVDA,Bing RSS,negative,-0.9688548445701599
+2026-12-15 05:03:11,"Nvidia stock hits lowest close since May 2025, wipes out gains after Jensen Huang's return as CEO",NVDA,Bing RSS,negative,-0.9370745420455933
+2026-12-12 09:13:00,Wedbush sends a blunt signal to Nvidia stock investors,NVDA,Bing RSS,negative,-0.8075653910636902
+2026-12-15 10:43:00,"Stock Market Today: Dow, S&P 500 and Nasdaq set to climb ahead of next round of inflation data; Oracle stock rises: live updates - MarketWatch",TSLA,Google RSS,neutral,0.0
+2026-12-15 03:26:00,"Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings - Investor's Business Daily",TSLA,Google RSS,positive,0.7418163418769836
+2026-12-15 13:52:25,Sector Update: Consumer Stocks Advancing Pre-Bell Tuesday,TSLA,Yahoo RSS,neutral,0.0
+2026-12-15 00:43:40,Meta (NASDAQ:META) Stock Tumbles as Global Outages and Analyst Price Target Cut Shake Investor Confidence - Stocks Down Under,META,Google RSS,negative,-0.9714151620864868
+2026-12-15 05:53:00,3 key reasons to hold Netflix stock despite a 24.5% decline in 6 months,NFLX,Bing RSS,positive,0.6592686176300049
+2026-12-15 02:52:24,"Dow, S&P 500, Nasdaq Futures Climb Overnight As Oracle Results Lift Sentiment Ahead Of PPI Data — ORCL, NFLX, NVAX, USAR Stocks In Focus",NFLX,Yahoo RSS,positive,0.8453348875045776
