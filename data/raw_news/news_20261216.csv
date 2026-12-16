@@ -1,0 +1,27 @@
+date,headline,ticker,source,sentiment_label,compound
+2026-12-15 15:14:05,Apple Stock (AAPL) Falls Despite ‘New Chapter’ in $600B U.S. Manufacturing Push - TipRanks,AAPL,Google RSS,negative,-0.9668092131614685
+2026-12-14 20:57:05,"Apple stock outlook for 2027: overvalued at current price, analysts see limited upside - Investing.com",AAPL,Google RSS,neutral,0.0
+2026-12-16 07:00:00,"Nvidia Stock Must Double, and Retail Investors Expect a Long Wait",AAPL,Yahoo RSS,negative,-0.6863149404525757
+2026-12-15 21:58:40,Nvidia stock hits lowest level since May 2025,AAPL,Yahoo RSS,negative,-0.941724419593811
+2026-12-14 12:01:00,2 Exceptional Growth Stocks to Buy in December and Hold for 20 Years - Nasdaq,GOOGL,Google RSS,neutral,0.0
+2026-12-15 21:58:40,Nvidia stock hits lowest level since May 2025,GOOGL,Yahoo RSS,negative,-0.941724419593811
+2026-12-15 19:13:29,"JPMorgan Sets Wall Street’s Lowest 2027 S&P 500 Target, Adds Microsoft To Top Stock List - TradingView",MSFT,Google RSS,neutral,0.0
+2026-12-15 18:07:29,Microsoft Stock (NASDAQ:MSFT) Slips amid Microsoft 365 Flaw Discovery - TipRanks,MSFT,Google RSS,negative,-0.9683735966682434
+2026-12-15 17:08:47,Microsoft Stocks Move Higher After JPMorgan Adds Shares to Focus List - TradingView,MSFT,Google RSS,neutral,0.0
+2026-12-09 16:36:18,"Microsoft shares fall as Cleveland Research highlights Microsoft 365, Copilot concerns (MSFT:NASDAQ) - Seeking Alpha",MSFT,Google RSS,negative,-0.9273593425750732
+2026-12-10 14:17:00,Microsoft Stock Could Be Poised for a Strong Comeback in 2027 - 24/7 Wall St.,MSFT,Google RSS,positive,0.9087890386581421
+2026-12-10 15:40:49,Microsoft Stock Could Be Poised for a Strong Comeback in 2027 - The Globe and Mail,MSFT,Google RSS,positive,0.6984787583351135
+2026-12-15 21:58:40,Nvidia stock hits lowest level since May 2025,MSFT,Yahoo RSS,negative,-0.941724419593811
+2026-12-16 02:20:00,Prediction: Nvidia Stock Will Recover Its October Record High by June 2028 - Nasdaq,NVDA,Google RSS,positive,0.9083991050720215
+2026-12-16 02:00:00,Prediction: Nvidia Stock Will Recover Its October Record High by June 2028 - The Motley Fool,NVDA,Google RSS,positive,0.8935980796813965
+2026-12-15 21:25:00,Five Resilient Dow Jones Stocks Flash A Warning As Nvidia Hits New Low - Investor's Business Daily,NVDA,Google RSS,negative,-0.8926733136177063
+2026-12-16 06:00:00,"Nvidia Stock Must Double, and Retail Investors Expect a Long Wait - BeInCrypto",NVDA,Google RSS,negative,-0.8747991919517517
+2026-12-11 07:31:00,"Nvidia Stock Is Down 47% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028. - Nasdaq",NVDA,Google RSS,negative,-0.9518972635269165
+2026-12-15 21:03:40,Nvidia's rally fades as analysts slash price targets and Fed officials signal more rate hikes - International Business Times,NVDA,Google RSS,negative,-0.7520141005516052
+2026-12-15 23:00:00,"Nvidia Stock Must Double, and Retail Investors Expect a Long Wait",NVDA,Bing RSS,negative,-0.6863149404525757
+2026-12-16 04:09:47,"Dow Jones Futures: Techs Signal Another Strong Open After Dow, Nvidia Hit New Lows",NVDA,Yahoo RSS,negative,-0.493395060300827
+2026-12-16 04:03:12,"Asia stocks dip as AI concerns, hawkish Fed outlook weigh",NVDA,Yahoo RSS,negative,-0.9497815370559692
+2026-12-15 00:43:40,Meta (NASDAQ:META) Stock Tumbles as Global Outages and Analyst Price Target Cut Shake Investor Confidence - Stocks Down Under,META,Google RSS,negative,-0.9714151620864868
+2026-12-15 20:48:06,Sector Update: Consumer Stocks Decline Late Afternoon,META,Yahoo RSS,negative,-0.9715571403503418
+2026-12-15 23:35:00,3-minute breakdowns: Netflix stock analysis: January 2025 earnings report,NFLX,Bing RSS,neutral,0.0
+2026-12-15 02:52:24,"Dow, S&P 500, Nasdaq Futures Climb Overnight As Oracle Results Lift Sentiment Ahead Of PPI Data — ORCL, NFLX, NVAX, USAR Stocks In Focus",NFLX,Yahoo RSS,positive,0.8453353643417358
