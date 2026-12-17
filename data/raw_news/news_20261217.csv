@@ -31,7 +31,18 @@ date,headline,ticker,source,sentiment_label,compound
 2026-12-12 08:00:02,Not Alphabet. Not Microsoft. Here’s my top cloud stock for 2027.,AMZN,Bing RSS,neutral,0.0
 2026-12-17 18:39:30,Sector Update: Tech Stocks Sharply Higher Thursday Afternoon,AMZN,Yahoo RSS,positive,0.9056183695793152
 2026-12-17 06:42:00,"Nvidia Stock Is Down 49% From Its High. History Suggests a $5,000 Investment Made Now Could Be Worth This Much by the End of 2027. - Nasdaq",NVDA,Google RSS,negative,-0.950230598449707
-2026-12-17 19:03:08,"Nvidia Stock Is Still Down 43% From Its High, but Analysts See 60% Upside. Should a $17 Billion Financing Deal Worry Investors? - The Motley Fool",NVDA,Google RSS,negative,-0.9590247869491577
+2026-12-17 19:03:08,"Nvidia Stock Is Still Down 43% From Its High, but Analysts See 60% Upside. Should a $17 Billion Financing Deal Worry Investors? - The Motley Fool",NVDA,Google RSS,negative,-0.9590247869491576
 2026-12-17 11:22:00,"Nvidia Stock Is Still Down 43% From Its High, but Analysts See 60% Upside. Should a $17 Billion Financing Deal Worry Investors?",NVDA,Bing RSS,negative,-0.966966986656189
 2026-12-17 18:39:30,Sector Update: Tech Stocks Sharply Higher Thursday Afternoon,NVDA,Yahoo RSS,positive,0.9056183695793152
 2026-12-17 15:13:54,Will Tesla stock extend its rally amid buyer dominance and bullish momentum? - Traders Union,TSLA,Google RSS,positive,0.5729244351387024
+2026-12-17 19:58:30,"The Nasdaq Is Back in the Green for 2026, but Tech Stocks Are Still 22% Off Their High",AAPL,Yahoo RSS,negative,-0.9472816586494446
+2026-12-17 21:21:03,Micron stock falls despite handily topping estimates amid high expectations,AAPL,Yahoo RSS,negative,-0.8755454421043396
+2026-12-17 06:17:00,Alphabet stock rebounds as Gemini launch offsets concerns over AI spending slowdown,GOOGL,Bing RSS,negative,-0.7245085835456848
+2026-12-17 20:44:44,Sector Update: Tech Stocks Sharply Higher Late Afternoon,AMZN,Yahoo RSS,positive,0.906806230545044
+2026-12-17 17:54:35,Microsoft Copilot growth slowed sharply in September quarter: report (MSFT) - Seeking Alpha,MSFT,Google RSS,negative,-0.9281069040298462
+2026-12-17 18:25:25,Wall Street rallies as Nvidia fears ease and confidence returns to AI trade - CNN,NVDA,Google RSS,positive,0.8897693753242493
+2026-12-17 23:00:02,Is Nvidia Stock a Bargain or a Falling Knife? - The Motley Fool,NVDA,Google RSS,neutral,0.0
+2026-12-17 15:00:00,Is Nvidia Stock a Bargain or a Falling Knife?,NVDA,Bing RSS,neutral,0.0
+2026-12-17 11:51:52,"Nvidia stock jumps 11% on cloud business model report as investors weigh Lutnick testimony, Micron earnings loom",NVDA,Bing RSS,negative,-0.5227093696594238
+2026-12-17 00:53:00,"Dow surges 900 points, with Nvidia its top-performing stock",NVDA,Bing RSS,positive,0.8606921434402466
+2026-12-17 23:09:19,"Dow Jones Futures: Nasdaq, Nvidia Fly As  Palantir Leads New Buys; Micron Falls Late On Earnings",NVDA,Yahoo RSS,negative,-0.5724896192550659
