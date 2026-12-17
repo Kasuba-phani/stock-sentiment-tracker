@@ -24,3 +24,14 @@ date,headline,ticker,source,sentiment_label,compound
 2026-12-17 10:09:12,"US Stock Futures Advance as AI Investment Announcements Support Technology Shares Ahead of Micron Earnings: Dow Jones, S&P, Nasdaq, Wall Street",AAPL,Yahoo RSS,positive,0.5347993969917297
 2026-12-17 09:15:48,"Stock market today: Dow, S&P 500, Nasdaq rise for second day with Lutnick hearing, Micron earnings on deck",AAPL,Yahoo RSS,positive,0.7680649757385254
 2026-12-17 12:16:09,"Top Bank Names AMD, Broadcom and Micron Its Top Chip Stocks for 2027",GOOGL,Yahoo RSS,neutral,0.0
+2026-12-17 15:57:40,SK hynix Stocks Climb 4.08% as Apple-Micron Deal Spotlights Tight Memory Supply,AAPL,Yahoo RSS,negative,-0.6622292995452881
+2026-12-17 19:18:58,Alphabet stock rebounds as Gemini launch offsets concerns over AI spending slowdown - Invezz,GOOGL,Google RSS,negative,-0.63987797498703
+2026-12-17 18:29:51,Amazon.com vs. Home Depot: Which Stock Is a Better Buy for 2027? - The Motley Fool,AMZN,Google RSS,neutral,0.0
+2026-12-17 10:50:00,Amazon.com vs. Home Depot: Which Stock Is a Better Buy for 2027?,AMZN,Bing RSS,neutral,0.0
+2026-12-12 08:00:02,Not Alphabet. Not Microsoft. Here’s my top cloud stock for 2027.,AMZN,Bing RSS,neutral,0.0
+2026-12-17 18:39:30,Sector Update: Tech Stocks Sharply Higher Thursday Afternoon,AMZN,Yahoo RSS,positive,0.9056183695793152
+2026-12-17 06:42:00,"Nvidia Stock Is Down 49% From Its High. History Suggests a $5,000 Investment Made Now Could Be Worth This Much by the End of 2027. - Nasdaq",NVDA,Google RSS,negative,-0.950230598449707
+2026-12-17 19:03:08,"Nvidia Stock Is Still Down 43% From Its High, but Analysts See 60% Upside. Should a $17 Billion Financing Deal Worry Investors? - The Motley Fool",NVDA,Google RSS,negative,-0.9590247869491577
+2026-12-17 11:22:00,"Nvidia Stock Is Still Down 43% From Its High, but Analysts See 60% Upside. Should a $17 Billion Financing Deal Worry Investors?",NVDA,Bing RSS,negative,-0.966966986656189
+2026-12-17 18:39:30,Sector Update: Tech Stocks Sharply Higher Thursday Afternoon,NVDA,Yahoo RSS,positive,0.9056183695793152
+2026-12-17 15:13:54,Will Tesla stock extend its rally amid buyer dominance and bullish momentum? - Traders Union,TSLA,Google RSS,positive,0.5729244351387024
