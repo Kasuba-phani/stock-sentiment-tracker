@@ -19,5 +19,8 @@ date,headline,ticker,source,sentiment_label,compound
 2026-12-17 00:45:48,U.S. stock futures upbeat after tech rebound boosts Wall St,AAPL,Yahoo RSS,positive,0.7141317129135132
 2026-12-15 04:29:00,Nvidia shares fall below $120 mark to lowest close since May 2025 - CNBC,NVDA,Google RSS,negative,-0.9104741215705872
 2026-12-16 02:00:00,Prediction: Nvidia Stock Will Recover Its October Record High by June 2028 - The Motley Fool,NVDA,Google RSS,positive,0.8935982584953308
-2026-12-17 01:38:00,"Nvidia Is Down Nearly 50% From Its High. History Says a $10,000 Investment Made Now Could Be Worth This Much by 2027. - Nasdaq",NVDA,Google RSS,negative,-0.9486208558082581
+2026-12-17 01:38:00,"Nvidia Is Down Nearly 50% From Its High. History Says a $10,000 Investment Made Now Could Be Worth This Much by 2027. - Nasdaq",NVDA,Google RSS,negative,-0.948620855808258
 2026-12-17 04:07:00,"Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys - Investor's Business Daily",TSLA,Google RSS,neutral,0.0
+2026-12-17 10:09:12,"US Stock Futures Advance as AI Investment Announcements Support Technology Shares Ahead of Micron Earnings: Dow Jones, S&P, Nasdaq, Wall Street",AAPL,Yahoo RSS,positive,0.5347993969917297
+2026-12-17 09:15:48,"Stock market today: Dow, S&P 500, Nasdaq rise for second day with Lutnick hearing, Micron earnings on deck",AAPL,Yahoo RSS,positive,0.7680649757385254
+2026-12-17 12:16:09,"Top Bank Names AMD, Broadcom and Micron Its Top Chip Stocks for 2027",GOOGL,Yahoo RSS,neutral,0.0
