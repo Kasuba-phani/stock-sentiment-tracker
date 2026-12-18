@@ -7,16 +7,16 @@ date,headline,ticker,source,sentiment_label,compound
 2026-12-17 06:17:00,Alphabet stock rebounds as Gemini launch offsets concerns over AI spending slowdown,GOOGL,Bing RSS,negative,-0.7245091795921326
 2026-12-17 18:29:51,Amazon.com vs. Home Depot: Which Stock Is a Better Buy for 2027? - The Motley Fool,AMZN,Google RSS,neutral,0.0
 2026-12-17 22:16:00,Growth Stocks? Value Stocks? Why Long-Term Investors Shouldn’t Care.,AMZN,Yahoo RSS,neutral,0.0
-2026-12-17 20:44:44,Sector Update: Tech Stocks Sharply Higher Late Afternoon,AMZN,Yahoo RSS,positive,0.9068063497543335
+2026-12-17 20:44:44,Sector Update: Tech Stocks Sharply Higher Late Afternoon,AMZN,Yahoo RSS,positive,0.9068063497543336
 2026-12-15 19:13:29,"JPMorgan Sets Wall Street’s Lowest 2027 S&P 500 Target, Adds Microsoft To Top Stock List - TradingView",MSFT,Google RSS,neutral,0.0
 2026-12-17 17:54:35,Microsoft Copilot growth slowed sharply in September quarter: report (MSFT) - Seeking Alpha,MSFT,Google RSS,negative,-0.9281069040298462
 2026-12-17 22:16:00,Growth Stocks? Value Stocks? Why Long-Term Investors Shouldn’t Care.,MSFT,Yahoo RSS,neutral,0.0
 2026-12-17 23:20:00,Is Nvidia Stock a Bargain or a Falling Knife? - Nasdaq,NVDA,Google RSS,neutral,0.0
 2026-12-17 06:42:00,"Nvidia Stock Is Down 49% From Its High. History Suggests a $5,000 Investment Made Now Could Be Worth This Much by the End of 2027. - Nasdaq",NVDA,Google RSS,negative,-0.950230598449707
 2026-12-17 18:25:25,Wall Street rallies as Nvidia fears ease and confidence returns to AI trade - CNN,NVDA,Google RSS,positive,0.8897694945335388
-2026-12-17 19:03:08,"Nvidia Stock Is Still Down 43% From Its High, but Analysts See 60% Upside. Should a $17 Billion Financing Deal Worry Investors? - The Motley Fool",NVDA,Google RSS,negative,-0.9590247869491577
+2026-12-17 19:03:08,"Nvidia Stock Is Still Down 43% From Its High, but Analysts See 60% Upside. Should a $17 Billion Financing Deal Worry Investors? - The Motley Fool",NVDA,Google RSS,negative,-0.9590247869491576
 2026-12-17 19:23:00,"Nvidia Stock Is Still Down 43% From Its High, but Analysts See 60% Upside. Should a $17 Billion Financing Deal Worry Investors? - Nasdaq",NVDA,Google RSS,negative,-0.9648045301437378
-2026-12-16 02:20:00,Prediction: Nvidia Stock Will Recover Its October Record High by June 2028 - Nasdaq,NVDA,Google RSS,positive,0.9083991050720215
+2026-12-16 02:20:00,Prediction: Nvidia Stock Will Recover Its October Record High by June 2028 - Nasdaq,NVDA,Google RSS,positive,0.9083991050720216
 2026-12-18 03:32:35,Why is the market up today? Nvidia jumps nearly 12% and the S&P 500 closes up 3.2% - Nacionale,NVDA,Google RSS,positive,0.520392656326294
 2026-12-16 02:00:00,Prediction: Nvidia Stock Will Recover Its October Record High by June 2028 - The Motley Fool,NVDA,Google RSS,positive,0.8935980796813965
 2026-12-17 13:07:00,"Nvidia stock jumps 11% on cloud business model report as investors weigh Lutnick testimony, Micron earnings loom",NVDA,Bing RSS,negative,-0.5227101445198059
@@ -26,3 +26,7 @@ date,headline,ticker,source,sentiment_label,compound
 2026-12-16 21:35:57,Uber snaps record losing streak as robotaxi pressure drags on the stock - CNBC,TSLA,Google RSS,negative,-0.8846636414527893
 2026-12-17 13:12:00,"Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys - Investor's Business Daily",TSLA,Google RSS,neutral,0.0
 2026-12-17 15:13:54,Will Tesla stock extend its rally amid buyer dominance and bullish momentum? - Traders Union,TSLA,Google RSS,positive,0.5729244351387024
+2026-12-18 09:50:34,Anthropic Is Already Worth More Than All but 7 Companies in the S&P 500. Is It Too Late to Buy the Stock? - The Globe and Mail,GOOGL,Google RSS,neutral,0.0
+2026-12-18 09:59:39,"US Stock Futures Decline as Micron Revenue Guidance Falls Short of Some Estimates and Bank of Japan Raises Rates: Dow Jones, S&P, Nasdaq, Wall Street",NVDA,Yahoo RSS,negative,-0.9334866404533386
+2026-12-16 14:50:00,Prediction: This Magnificent Seven Stock Will Jump 80% by 2028 Thanks to Agentic AI - Nasdaq,META,Google RSS,positive,0.9127311706542969
+2026-12-18 10:22:00,2 Unstoppable Growth Stocks to Buy in December's Market Sell-Off - Nasdaq,NFLX,Google RSS,neutral,0.0
