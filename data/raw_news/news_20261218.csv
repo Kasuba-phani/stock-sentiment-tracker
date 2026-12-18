@@ -38,3 +38,13 @@ date,headline,ticker,source,sentiment_label,compound
 2026-12-18 11:26:00,Why Nvidia's biggest bear is betting its stock will bounce back - Business Insider,NVDA,Google RSS,neutral,0.0
 2026-12-18 03:26:22,Why Nvidia's biggest bear is betting its stock will bounce back,NVDA,Bing RSS,neutral,0.0
 2026-12-18 17:20:02,The Nasdaq Is in a Correction. 2 Consumer Stocks to Buy and Hold Through the Volatility,NVDA,Yahoo RSS,neutral,0.0
+2026-12-18 10:08:00,Apple is showing early signs of a longer-term comeback. What the charts say,AAPL,Bing RSS,neutral,0.0
+2026-12-18 21:16:21,"US Equity Indexes Rise This Week as Santa Rally in Big Tech Defies Higher Treasury Yields, Dollar's 21-Month High",AAPL,Yahoo RSS,positive,0.6351885795593262
+2026-12-18 18:17:00,"Uber's record losing streak is over, but the threat remains",GOOGL,Yahoo RSS,negative,-0.6573744416236877
+2026-12-18 19:42:39,Amazon stock rises around 2.5% as price nears key resistance with bullish trend signs - Traders Union,AMZN,Google RSS,positive,0.8781185150146484
+2026-12-18 18:02:57,Rivian Is Up 13% This Week but Still Down 37% in 2026 Despite a Record R2 Ramp. Can RIVN Hit Analysts’ $18 Target by 2028?,AMZN,Yahoo RSS,negative,-0.7223384976387024
+2026-12-18 17:25:49,"Opinion: Consumers “Are the Winners of AI,” Not Shareholders, per Scott Galloway. So Where Does That Leave Microsoft and Alphabet?",MSFT,Yahoo RSS,neutral,0.0
+2026-12-18 21:16:21,"US Equity Indexes Rise This Week as Santa Rally in Big Tech Defies Higher Treasury Yields, Dollar's 21-Month High",NVDA,Yahoo RSS,positive,0.6351885795593262
+2026-12-18 18:17:00,"Uber's record losing streak is over, but the threat remains",TSLA,Yahoo RSS,negative,-0.6573744416236877
+2026-12-18 18:02:57,Rivian Is Up 13% This Week but Still Down 37% in 2026 Despite a Record R2 Ramp. Can RIVN Hit Analysts’ $18 Target by 2028?,TSLA,Yahoo RSS,negative,-0.7223384976387024
+2026-12-18 17:25:49,"Opinion: Consumers “Are the Winners of AI,” Not Shareholders, per Scott Galloway. So Where Does That Leave Microsoft and Alphabet?",META,Yahoo RSS,neutral,0.0
