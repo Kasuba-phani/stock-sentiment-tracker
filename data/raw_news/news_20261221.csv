@@ -1,0 +1,21 @@
+date,headline,ticker,source,sentiment_label,compound
+2026-12-20 18:30:01,These Are the Top 10 Largest Stocks in the S&P 500 Index. Here Are the 2 to Buy Right Now. - The Motley Fool,AAPL,Google RSS,neutral,0.0
+2026-12-16 21:21:00,Micron Stock Jumps On $8.5 Billion Apple Supply Deal - Investor's Business Daily,AAPL,Google RSS,neutral,0.0
+2026-12-20 18:50:29,These Are the Top 10 Largest Stocks in the S&P 500 Index. Here Are the 2 to Buy Right Now. - The Globe and Mail,AAPL,Google RSS,neutral,0.0
+2026-12-20 18:19:59,"Nvidia, Tesla, Apple and Other Magnificent Seven Stocks Rally: Is the Big Tech Sell-Off Finally Over? - Stocks Down Under",AAPL,Google RSS,negative,-0.9176918864250183
+2026-12-20 21:04:55,"Musk: “All Signs Suggest” Grok 4.9 “Will Be Strong,” Due in About a Month. Anthropic Should Watch January",GOOGL,Yahoo RSS,positive,0.8452848196029663
+2026-12-18 17:20:00,The Nasdaq Is in a Correction. 2 Consumer Stocks to Buy and Hold Through the Volatility - Nasdaq,AMZN,Google RSS,neutral,0.0
+2026-12-20 21:04:55,"Musk: “All Signs Suggest” Grok 4.9 “Will Be Strong,” Due in About a Month. Anthropic Should Watch January",AMZN,Yahoo RSS,positive,0.8452848196029663
+2026-12-18 15:26:08,Microsoft: A Strong Buy With A Particularly Attractive Risk-Reward Profile (Rating Upgrade) - Seeking Alpha,MSFT,Google RSS,positive,0.8933774828910828
+2026-12-17 18:25:25,Wall Street rallies as Nvidia fears ease and confidence returns to AI trade - CNN,NVDA,Google RSS,positive,0.8897694945335388
+2026-12-18 11:26:00,Why Nvidia's biggest bear is betting its stock will bounce back - Business Insider,NVDA,Google RSS,neutral,0.0
+2026-12-17 23:20:00,Is Nvidia Stock a Bargain or a Falling Knife? - Nasdaq,NVDA,Google RSS,neutral,0.0
+2026-12-17 06:42:00,"Nvidia Stock Is Down 49% From Its High. History Suggests a $5,000 Investment Made Now Could Be Worth This Much by the End of 2027. - Nasdaq",NVDA,Google RSS,negative,-0.950230598449707
+2026-12-16 02:20:00,Prediction: Nvidia Stock Will Recover Its October Record High by June 2028 - Nasdaq,NVDA,Google RSS,positive,0.9083991050720215
+2026-12-17 19:03:08,"Nvidia Stock Is Still Down 43% From Its High, but Analysts See 60% Upside. Should a $17 Billion Financing Deal Worry Investors? - The Motley Fool",NVDA,Google RSS,negative,-0.9590247869491577
+2026-12-18 03:26:22,Why Nvidia's biggest bear is betting its stock will bounce back,NVDA,Bing RSS,neutral,0.0
+2026-12-20 16:26:00,"Dow Jones futures rise after big market rally; CrowdStrike, Tesla, SpaceX among 17 buys",TSLA,Bing RSS,positive,0.6432214975357056
+2026-12-20 08:01:06,Anthropic Joins the Nasdaq-100 Monday After “So Much Front-Running.” Tesla’s 2020 Index Debut Is the Warning,TSLA,Yahoo RSS,neutral,0.0
+2026-12-16 14:50:00,Prediction: This Magnificent Seven Stock Will Jump 80% by 2028 Thanks to Agentic AI - Nasdaq,META,Google RSS,positive,0.9127313494682312
+2026-12-19 15:52:08,"AI Capex Is “About Half of S&P Earnings Growth in 2026,” per Goldman. Any Capex Cut Hits the Whole Index",META,Yahoo RSS,neutral,0.0
+2026-12-18 10:22:00,2 Unstoppable Growth Stocks to Buy in December's Market Sell-Off - Nasdaq,NFLX,Google RSS,neutral,0.0
