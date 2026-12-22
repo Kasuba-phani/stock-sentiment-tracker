@@ -1,0 +1,29 @@
+date,headline,ticker,source,sentiment_label,compound
+2026-12-21 16:41:40,Apple stock climbs amid buyer dominance and strong upward momentum - Traders Union,AAPL,Google RSS,positive,0.9455498456954956
+2026-12-20 18:30:01,These Are the Top 10 Largest Stocks in the S&P 500 Index. Here Are the 2 to Buy Right Now. - The Motley Fool,AAPL,Google RSS,neutral,0.0
+2026-12-22 00:04:07,"Wall St closes higher for fourth straight day as Alphabet, Meta climb - Reuters",GOOGL,Google RSS,positive,0.6745533347129822
+2026-12-21 14:52:00,Top 3 Streaming Stocks to Tap Rising Demand for Digital Content - Nasdaq,GOOGL,Google RSS,positive,0.7186163067817688
+2026-12-21 17:00:32,"Why is the US stock market rising today? 5 reasons Wall Street rallies before Christmas as Dow, S&P 500 an - The Economic Times",GOOGL,Google RSS,neutral,0.0
+2026-12-21 15:57:15,"Nasdaq 100 and S&P500: Alphabet Gains 4%, but Nasdaq Composite Falls - FXEmpire",GOOGL,Google RSS,positive,0.7926729917526245
+2026-12-21 21:16:41,"US stocks extend winning streak to fourth day as Alphabet, Meta lead gains - The Economic Times",GOOGL,Google RSS,positive,0.5980165004730225
+2026-12-21 21:11:16,"Wall St posts fourth day of gains as Alphabet, Meta climb - The Standard (HK)",GOOGL,Google RSS,positive,0.8461867570877075
+2026-12-21 21:09:43,Stocks close higher to start the holiday week,GOOGL,Yahoo RSS,positive,0.9057560563087463
+2026-12-21 22:13:03,"Amazon Stock Forecast: Analysts Average $327, Highest Target $405 – what is priced in at $270? - AktienCheck.de",AMZN,Google RSS,neutral,0.0
+2026-12-18 17:00:02,The Nasdaq Is in a Correction. 2 Consumer Stocks to Buy and Hold Through the Volatility - The Motley Fool,AMZN,Google RSS,neutral,0.0
+2026-12-21 04:47:00,Amazon’s Retail Business Could Be Hiding a Much More Valuable Stock Story,AMZN,Bing RSS,neutral,0.0
+2026-12-21 14:58:47,Microsoft stock climbs as Nadella warns AI raises cyber risks - StreetInsider,MSFT,Google RSS,negative,-0.7809387445449829
+2026-12-21 14:22:01,Nvidia Stock's Biggest Risk in 2027: Its Top Customers Are Building Their Own AI Chips - The Motley Fool,NVDA,Google RSS,neutral,0.0
+2026-12-17 23:20:00,Is Nvidia Stock a Bargain or a Falling Knife? - Nasdaq,NVDA,Google RSS,neutral,0.0
+2026-12-21 21:36:03,"Wall Street and oil gain as investors eye AI, inflation risks - Reuters",NVDA,Google RSS,neutral,0.0
+2026-12-17 06:42:00,"Nvidia Stock Is Down 49% From Its High. History Suggests a $5,000 Investment Made Now Could Be Worth This Much by the End of 2027. - Nasdaq",NVDA,Google RSS,negative,-0.9502304792404175
+2026-12-18 11:26:00,Why Nvidia's biggest bear is betting its stock will bounce back - Business Insider,NVDA,Google RSS,neutral,0.0
+2026-12-16 02:20:00,Prediction: Nvidia Stock Will Recover Its October Record High by June 2028 - Nasdaq,NVDA,Google RSS,positive,0.9083991050720215
+2026-12-21 05:30:11,Nvidia's $952 billion day leads the year that rewrote the record book for one-day stock swings: Chart of the Day,NVDA,Bing RSS,neutral,0.0
+2026-12-18 03:26:22,Why Nvidia's biggest bear is betting its stock will bounce back,NVDA,Bing RSS,neutral,0.0
+2026-12-21 21:58:00,"Dow Jones Futures: Stocks Extend Winning Streaks As Elon Musk-Led SpaceX, Tesla, Rubrik Eye Latest Buy Points - Investor's Business Daily",TSLA,Google RSS,neutral,0.0
+2026-12-21 13:08:00,"Dow Jones Futures Rise, Add To Big Market Rally; CrowdStrike, Tesla, SpaceX Among 17 Buys - Investor's Business Daily",TSLA,Google RSS,neutral,0.0
+2026-12-21 18:45:26,Tesla Investor Ross Gerber Upgrades FSD Verdict: ‘Pretty Good’ Becomes ‘Very Good’,TSLA,Yahoo RSS,positive,0.8391067981719971
+2026-12-22 00:04:07,"Wall St closes higher for fourth straight day as Alphabet, Meta climb - Reuters",META,Google RSS,positive,0.6745533347129822
+2026-12-21 17:20:32,"Nvidia Is Driving “About a Quarter of S&P Earnings Growth,” per Goldman. Index Funds Can’t Escape Its Slump",META,Yahoo RSS,neutral,0.0
+2026-12-18 10:22:00,2 Unstoppable Growth Stocks to Buy in December's Market Sell-Off - Nasdaq,NFLX,Google RSS,neutral,0.0
+2026-12-21 06:17:02,History says what Netflix stock usually does after its January earnings report. The next one is Jan. 21.,NFLX,Bing RSS,neutral,0.0
