@@ -29,3 +29,12 @@ date,headline,ticker,source,sentiment_label,compound
 2026-12-21 06:17:02,History says what Netflix stock usually does after its January earnings report. The next one is Jan. 21.,NFLX,Bing RSS,neutral,0.0
 2026-12-21 04:40:27,"Alphabet, Microsoft, Comcast and a consumer cyclical stock on CNBC’s ‘Final Trades’",MSFT,Bing RSS,neutral,0.0
 2026-12-21 21:16:41,"US stocks extend winning streak to fourth day as Alphabet, Meta lead gains - The Economic Times",META,Google RSS,positive,0.5980165004730225
+2026-12-22 15:30:35,"Anthropic Doesn't Sell Chips. Why Is the Stock Falling With Nvidia, Broadcom? - Benzinga",GOOGL,Google RSS,negative,-0.5561389923095703
+2026-12-21 13:24:18,Amazon’s Retail Business Could Be Hiding a Much More Valuable Stock Story - The Globe and Mail,AMZN,Google RSS,neutral,0.0
+2026-12-22 08:28:00,Is Microsoft Stock a Buy After Its Best 4-Day Run Since August? - Nasdaq,MSFT,Google RSS,neutral,0.0
+2026-12-22 14:58:41,Microsoft stock remains range-bound as oversold Stoch RSI signals short-term selling exhaustion - Traders Union,MSFT,Google RSS,negative,-0.9579833745956421
+2026-12-22 12:58:04,Why Is NVIDIA Stock Falling Tuesday? - Benzinga,NVDA,Google RSS,negative,-0.9121822118759155
+2026-12-17 23:00:02,Is Nvidia Stock a Bargain or a Falling Knife? - The Motley Fool,NVDA,Google RSS,neutral,0.0
+2026-12-22 10:36:00,Tesla's Share of U.S. EV Sales Tops 54% as It Sells Fewer Cars - Good Sign or Red Flag for Investors? - FinanceBuzz,TSLA,Google RSS,positive,0.785496175289154
+2026-12-18 18:33:00,"3 AI Stocks Leading the Market Rebound (META, APP, ANET) - Nasdaq",META,Google RSS,neutral,0.0
+2026-12-22 02:44:37,"US markets today: Why did Anthropic stock plunge 4% while Nvidia, Broadcom and other AI stocks rallied? Explained - Livemint",META,Google RSS,neutral,0.0
