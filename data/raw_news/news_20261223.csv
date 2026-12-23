@@ -37,3 +37,6 @@ date,headline,ticker,source,sentiment_label,compound
 2026-12-23 15:39:00,"These Are The Top Dow Jones Stocks For 2027, Analysts Say. Here's What They Share. - Investor's Business Daily",NVDA,Google RSS,neutral,0.0
 2026-12-23 16:33:45,"The Best ETF for Retirees Who Own Too Much SPY: VXUS Holds 8,986 Stocks Outside the U.S. and Yields 2.77%",NVDA,Yahoo RSS,neutral,0.0
 2026-12-23 14:38:36,Tesla stock weekly forecast: Consolidation expected within established trading range - Traders Union,TSLA,Google RSS,neutral,0.0
+2026-12-23 21:51:36,"US Stocks Rise as Key Inflation Print Cools, Nvidia Recovers - Bloomberg.com",NVDA,Google RSS,neutral,0.0
+2026-12-23 21:02:55,Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters,NVDA,Google RSS,negative,-0.4063718020915985
+2026-12-23 20:57:44,Sector Update: Consumer Stocks Advance Late Afternoon,TSLA,Yahoo RSS,positive,0.7218766808509827
