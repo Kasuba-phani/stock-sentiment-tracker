@@ -10,8 +10,13 @@ date,headline,ticker,source,sentiment_label,compound
 2026-12-22 12:58:04,Why Is NVIDIA Stock Falling Tuesday? - NVIDIA (NASDAQ:NVDA) - Benzinga,NVDA,Google RSS,negative,-0.9098055362701416
 2026-12-17 23:20:00,Is Nvidia Stock a Bargain or a Falling Knife? - Nasdaq,NVDA,Google RSS,neutral,0.0
 2026-12-22 16:57:15,Why is Tesla stock falling despite Europe sales growth? - TradingView,TSLA,Google RSS,negative,-0.8617117404937744
-2026-12-22 03:32:00,Why is Tesla stock falling despite Europe sales growth?,TSLA,Bing RSS,negative,-0.9442917108535767
+2026-12-22 03:32:00,Why is Tesla stock falling despite Europe sales growth?,TSLA,Bing RSS,negative,-0.9442917108535768
 2026-12-23 20:57:44,Sector Update: Consumer Stocks Advance Late Afternoon,TSLA,Yahoo RSS,positive,0.7218766808509827
 2026-12-22 16:28:00,Meta Stock Rides Winning Streak. Why Analyst Says Rising Muse Costs Could Be Good Thing. - Investor's Business Daily,META,Google RSS,neutral,0.0
 2026-12-21 10:54:00,"Wall St closes higher for fourth straight day as Alphabet, Meta climb - Reuters",META,Google RSS,positive,0.6745533347129822
 2026-12-24 02:59:11,US markets today: Nvidia to Meta - How did Magnificent Seven stocks performed amid Santa rally? - Livemint,META,Google RSS,neutral,0.0
+2026-12-24 10:30:00,Yorkville Ives maintains 'outperform' rating on Alphabet with $400 target as cloud and TPUs drive growth,AAPL,Yahoo RSS,positive,0.9375271797180176
+2026-12-24 10:30:00,Yorkville Ives maintains 'outperform' rating on Alphabet with $400 target as cloud and TPUs drive growth,GOOGL,Yahoo RSS,positive,0.9375271797180176
+2026-12-18 03:26:22,Why Nvidia's biggest bear is betting its stock will bounce back,NVDA,Bing RSS,neutral,0.0
+2026-12-22 03:15:00,"Dow Jones Futures: Stocks Extend Winning Streaks As Elon Musk-Led SpaceX, Tesla, Rubrik Eye Latest Buy Points - Investor's Business Daily",TSLA,Google RSS,neutral,0.0
+2026-12-24 10:30:00,Yorkville Ives maintains 'outperform' rating on Alphabet with $400 target as cloud and TPUs drive growth,META,Yahoo RSS,positive,0.9375271797180176
