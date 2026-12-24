@@ -20,7 +20,7 @@ date,headline,ticker,source,sentiment_label,compound
 2026-12-18 03:26:22,Why Nvidia's biggest bear is betting its stock will bounce back,NVDA,Bing RSS,neutral,0.0
 2026-12-22 03:15:00,"Dow Jones Futures: Stocks Extend Winning Streaks As Elon Musk-Led SpaceX, Tesla, Rubrik Eye Latest Buy Points - Investor's Business Daily",TSLA,Google RSS,neutral,0.0
 2026-12-24 10:30:00,Yorkville Ives maintains 'outperform' rating on Alphabet with $400 target as cloud and TPUs drive growth,META,Yahoo RSS,positive,0.9375271797180176
-2026-12-21 08:41:00,Apple stock climbs amid buyer dominance and strong upward momentum,AAPL,Bing RSS,positive,0.9406334757804871
+2026-12-21 08:41:00,Apple stock climbs amid buyer dominance and strong upward momentum,AAPL,Bing RSS,positive,0.9406334757804872
 2026-12-24 16:35:28,Microsoft Has More Demand Than It Can Supply,GOOGL,Yahoo RSS,neutral,0.0
 2026-12-24 16:04:24,"Dow jumps 400 points, Wall Street on track for winning week as investors bet on Santa rally",GOOGL,Yahoo RSS,positive,0.6439214944839478
 2026-12-24 16:35:28,Microsoft Has More Demand Than It Can Supply,AMZN,Yahoo RSS,neutral,0.0
@@ -30,3 +30,6 @@ date,headline,ticker,source,sentiment_label,compound
 2026-12-24 09:05:00,Meta stock rallies amid strong buyer support and limited downside risk,META,Bing RSS,positive,0.9199397563934326
 2026-12-24 06:24:00,Meta Platforms stock weekly forecast: Emerging move higher heads toward upper range as technicals flash caution,META,Bing RSS,positive,0.9310226440429688
 2026-12-24 16:04:24,"Dow jumps 400 points, Wall Street on track for winning week as investors bet on Santa rally",META,Yahoo RSS,positive,0.6439214944839478
+2026-12-24 22:11:26,3 Defense Stocks Retail Investors Are Watching After New AI Chip Export Controls,NVDA,Yahoo RSS,neutral,0.0
+2026-12-24 04:47:01,Prediction: Tesla stock finishes 2027 near this level,TSLA,Bing RSS,neutral,0.0
+2026-12-24 16:04:24,"Dow jumps 400 points, Wall Street posts winning week as investors bet on Santa rally",META,Yahoo RSS,positive,0.7659408450126648
