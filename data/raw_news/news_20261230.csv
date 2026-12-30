@@ -24,9 +24,17 @@ date,headline,ticker,source,sentiment_label,compound
 2026-12-30 02:03:00,Amazon sends a surprising signal to SpaceX stock investors - TheStreet,AMZN,Google RSS,positive,0.8289520144462585
 2026-12-30 08:10:30,Microsoft: Still A Quality Growth Stock (MSFT) - Seeking Alpha,MSFT,Google RSS,positive,0.5774673819541931
 2026-12-30 00:11:00,Microsoft: Still A Quality Growth Stock,MSFT,Bing RSS,positive,0.6987442374229431
-2026-12-30 15:25:26,Tesla stock is headed for its first yearly drop since 2022 as AI and SpaceX merger hopes fade - Quartz,TSLA,Google RSS,negative,-0.9701579213142395
-2026-12-30 05:16:00,"Tesla shares set for first yearly decline since 2022 amid AI, SpaceX setbacks",TSLA,Bing RSS,negative,-0.9720911383628845
+2026-12-30 15:25:26,Tesla stock is headed for its first yearly drop since 2022 as AI and SpaceX merger hopes fade - Quartz,TSLA,Google RSS,negative,-0.9701579213142396
+2026-12-30 05:16:00,"Tesla shares set for first yearly decline since 2022 amid AI, SpaceX setbacks",TSLA,Bing RSS,negative,-0.9720911383628844
 2026-12-30 15:32:34,Tesla is headed for its biggest annual stock decline since 2022,TSLA,Yahoo RSS,negative,-0.9712698459625244
 2026-12-30 12:00:00,Tesla is on the cusp of record annual sales after 2 years of declines,TSLA,Yahoo RSS,positive,0.9344347715377808
 2026-12-30 12:48:50,Micron falls 4.5% as memory and storage stocks decline - Opening Bell Daily,META,Google RSS,negative,-0.9666998982429504
 2026-12-30 13:49:18,Update: US Equity Futures Rise Pre-Bell as Traders Await Fed December Minutes,META,Yahoo RSS,negative,-0.4100886583328247
+2026-12-30 18:56:10,Shares of cybersecurity companies surged following a breach in Google's cloud - Oninvest,GOOGL,Google RSS,negative,-0.6542097330093384
+2026-12-30 03:30:00,Alphabet Stock Has Multiple Growth Catalysts. Analysts See Upside in 2027.,GOOGL,Bing RSS,positive,0.713241457939148
+2026-12-30 14:17:55,RDN Gains From Portfolio Expansion and Higher Reinvestment Yields - Zacks Investment Research,AMZN,Google RSS,positive,0.9237130880355835
+2026-12-30 17:15:46,Microsoft stock forecast: Rebound stalls near $465 ahead of Fed minutes - Traders Union,MSFT,Google RSS,negative,-0.9564440250396729
+2026-12-30 19:31:35,Microsoft's three 20% drops since 2024: reading a drawdown for NASDAQ:MSFT by MeanStreetAnalytics - TradingView,MSFT,Google RSS,negative,-0.8780432343482971
+2026-12-30 21:24:36,US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry,NVDA,Yahoo RSS,negative,-0.9358727931976318
+2026-12-30 21:24:36,US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry,META,Yahoo RSS,negative,-0.9358727931976318
+2026-12-30 13:07:42,Micron falls 4.5% as memory and storage stocks decline - Opening Bell Daily,NFLX,Google RSS,negative,-0.9666998982429504
