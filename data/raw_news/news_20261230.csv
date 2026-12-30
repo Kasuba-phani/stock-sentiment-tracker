@@ -2,12 +2,17 @@ date,headline,ticker,source,sentiment_label,compound
 2026-12-29 19:00:00,"Dow Jones Tech Titan Apple Stock, Elon Musk-Led SpaceX Approach New Buy Points - Investor's Business Daily",AAPL,Google RSS,neutral,0.0
 2026-12-29 17:36:11,"All 30 Dow Jones Stocks Ranked: Buy, Sell or Hold?",AAPL,Yahoo RSS,neutral,0.0
 2026-12-29 23:28:27,"US stock market today: Will there be Santa Claus rally to cheer S&P 500, Nasdaq, Dow Jones? Check top gain - The Economic Times",GOOGL,Google RSS,neutral,0.0
-2026-12-29 21:10:26,Stocks Drop as Treasury Yields Rise: Stock Market Today,GOOGL,Yahoo RSS,negative,-0.9623503684997559
+2026-12-29 21:10:26,Stocks Drop as Treasury Yields Rise: Stock Market Today,GOOGL,Yahoo RSS,negative,-0.962350368499756
 2026-12-25 20:11:00,Should You Buy Amazon Stock After U.S. Retailers' Fastest Holiday Sales Growth Since 2022? - Nasdaq,AMZN,Google RSS,neutral,0.0
 2026-12-29 17:36:11,"All 30 Dow Jones Stocks Ranked: Buy, Sell or Hold?",AMZN,Yahoo RSS,neutral,0.0
 2026-12-29 08:50:00,Why Microsoft Stock Could Be the Top Dow Name to Bet on for a Bounce in 2027,MSFT,Bing RSS,neutral,0.0
 2026-12-28 12:04:31,Microsoft stock dips amid SpaceX spending forecast: What's going on?,MSFT,Bing RSS,negative,-0.9513109922409058
 2026-12-29 17:36:11,"All 30 Dow Jones Stocks Ranked: Buy, Sell or Hold?",MSFT,Yahoo RSS,neutral,0.0
 2026-12-29 23:25:01,Why Micron Stock Keeps Falling,NVDA,Yahoo RSS,neutral,0.0
-2026-12-29 21:48:33,"Update: US Equity Indexes Fall as Chipmakers Soft Amid Thin Trading Volumes, Higher Treasury Yields",NVDA,Yahoo RSS,negative,-0.9703594446182251
+2026-12-29 21:48:33,"Update: US Equity Indexes Fall as Chipmakers Soft Amid Thin Trading Volumes, Higher Treasury Yields",NVDA,Yahoo RSS,negative,-0.9703594446182252
 2026-12-29 20:49:03,Sector Update: Consumer Stocks Ease Late Afternoon,TSLA,Yahoo RSS,positive,0.653108537197113
+2026-12-30 03:47:23,"Dow, S&P 500, Nasdaq Futures Recover Overnight Ahead Of Fed December Minutes — PANW, RBLX, AAPL, FTNT In Focus",AAPL,Yahoo RSS,neutral,0.0
+2026-12-30 04:06:24,Asia stocks hesitant as AI concerns weigh on chipmakers; Fed minutes eyed,GOOGL,Yahoo RSS,negative,-0.9023854732513428
+2026-12-30 00:35:00,U.S. stock futures tick higher ahead of Fed minutes,GOOGL,Yahoo RSS,positive,0.5613815188407898
+2026-12-29 18:03:00,Amazon sends a surprising signal to SpaceX stock investors,AMZN,Bing RSS,positive,0.8651188015937805
+2026-12-27 12:06:00,"SPCX, GOOGL, AMZN, META, INTC— Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week - Stocktwits",META,Google RSS,neutral,0.0
