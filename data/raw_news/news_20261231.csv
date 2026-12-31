@@ -1,0 +1,27 @@
+date,headline,ticker,source,sentiment_label,compound
+2026-12-29 19:00:00,"Dow Jones Tech Titan Apple Stock, Elon Musk-Led SpaceX Approach New Buy Points - Investor's Business Daily",AAPL,Google RSS,neutral,0.0
+2026-12-30 12:46:32,Apple Stock (AAPL): Forecasting the rally after an Elliott Wave flat correction - FXStreet,AAPL,Google RSS,neutral,0.0
+2026-12-30 15:29:53,How many weeks in a row does Apple stock usually rise for NASDAQ:AAPL by chanceuponatrade - TradingView,AAPL,Google RSS,neutral,0.0
+2026-12-30 23:51:20,"S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation —  ANT, UBER, INTC, NVDA, SPCX In Focus",AAPL,Yahoo RSS,negative,-0.916206419467926
+2026-12-30 11:30:07,Alphabet Stock Has Multiple Growth Catalysts. Analysts See Upside in 2027. - Barchart.com,GOOGL,Google RSS,neutral,0.0
+2026-12-30 18:56:10,Shares of cybersecurity companies surged following a breach in Google's cloud - Oninvest,GOOGL,Google RSS,negative,-0.6542074084281921
+2026-12-30 23:13:25,"Nvidia, Microsoft and Alphabet Just Got Major Vote of Confidence From Options Traders - TradingView",GOOGL,Google RSS,positive,0.5755622386932373
+2026-12-30 03:30:00,Alphabet Stock Has Multiple Growth Catalysts. Analysts See Upside in 2027.,GOOGL,Bing RSS,positive,0.7132444977760315
+2026-12-30 23:51:20,"S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation —  ANT, UBER, INTC, NVDA, SPCX In Focus",GOOGL,Yahoo RSS,negative,-0.916206419467926
+2026-12-30 23:33:00,"Rubrik stock hits record high, leaving bullish Wall Street analysts behind",GOOGL,Yahoo RSS,negative,-0.6614822149276733
+2026-12-30 23:13:25,"Nvidia, Microsoft and Alphabet Just Got Major Vote of Confidence From Options Traders",GOOGL,Yahoo RSS,positive,0.7440645694732666
+2026-12-25 20:11:00,Should You Buy Amazon Stock After U.S. Retailers' Fastest Holiday Sales Growth Since 2022? - Nasdaq,AMZN,Google RSS,neutral,0.0
+2026-12-30 21:48:07,"Amazon’s Instinct Deal Will Likely Have a Small Sales Impact, But It Offers Big Strategic Leverage - Barchart.com",AMZN,Google RSS,neutral,0.0
+2026-12-30 14:17:55,RDN Gains From Portfolio Expansion and Higher Reinvestment Yields - Zacks Investment Research,AMZN,Google RSS,positive,0.9237135648727417
+2026-12-29 18:03:00,Amazon sends a surprising signal to SpaceX stock investors,AMZN,Bing RSS,positive,0.8651188015937805
+2026-12-30 08:10:30,Microsoft: Still A Quality Growth Stock (MSFT) - Seeking Alpha,MSFT,Google RSS,positive,0.5774685740470886
+2026-12-30 17:15:46,Microsoft stock forecast: Rebound stalls near $465 ahead of Fed minutes - Traders Union,MSFT,Google RSS,negative,-0.956444263458252
+2026-12-30 23:13:25,"Nvidia, Microsoft and Alphabet Just Got Major Vote of Confidence From Options Traders - TradingView",MSFT,Google RSS,positive,0.5755622386932373
+2026-12-30 19:31:35,Microsoft's three 20% drops since 2024: reading a drawdown for NASDAQ:MSFT by MeanStreetAnalytics - TradingView,MSFT,Google RSS,negative,-0.8780434727668762
+2026-12-30 00:11:00,Microsoft: Still A Quality Growth Stock,MSFT,Bing RSS,positive,0.6987435817718506
+2026-12-30 23:13:25,"Nvidia, Microsoft and Alphabet Just Got Major Vote of Confidence From Options Traders",MSFT,Yahoo RSS,positive,0.7440645694732666
+2026-12-30 23:51:20,"S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation —  ANT, UBER, INTC, NVDA, SPCX In Focus",NVDA,Yahoo RSS,negative,-0.916206419467926
+2026-12-30 23:13:25,"Nvidia, Microsoft and Alphabet Just Got Major Vote of Confidence From Options Traders",NVDA,Yahoo RSS,positive,0.7440645694732666
+2026-12-30 15:25:26,Tesla stock is headed for its first yearly drop since 2022 as AI and SpaceX merger hopes fade - Quartz,TSLA,Google RSS,negative,-0.9701579213142395
+2026-12-30 07:32:34,Tesla is headed for its biggest annual stock decline since 2022,TSLA,Bing RSS,negative,-0.9712698459625244
+2026-12-30 21:24:36,US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry,META,Yahoo RSS,negative,-0.9358729124069214
