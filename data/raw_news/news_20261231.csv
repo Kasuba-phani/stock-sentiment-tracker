@@ -12,7 +12,7 @@ date,headline,ticker,source,sentiment_label,compound
 2026-12-30 23:13:25,"Nvidia, Microsoft and Alphabet Just Got Major Vote of Confidence From Options Traders",GOOGL,Yahoo RSS,positive,0.7440645694732666
 2026-12-25 20:11:00,Should You Buy Amazon Stock After U.S. Retailers' Fastest Holiday Sales Growth Since 2022? - Nasdaq,AMZN,Google RSS,neutral,0.0
 2026-12-30 21:48:07,"Amazon’s Instinct Deal Will Likely Have a Small Sales Impact, But It Offers Big Strategic Leverage - Barchart.com",AMZN,Google RSS,neutral,0.0
-2026-12-30 14:17:55,RDN Gains From Portfolio Expansion and Higher Reinvestment Yields - Zacks Investment Research,AMZN,Google RSS,positive,0.9237135648727417
+2026-12-30 14:17:55,RDN Gains From Portfolio Expansion and Higher Reinvestment Yields - Zacks Investment Research,AMZN,Google RSS,positive,0.9237135648727416
 2026-12-29 18:03:00,Amazon sends a surprising signal to SpaceX stock investors,AMZN,Bing RSS,positive,0.8651188015937805
 2026-12-30 08:10:30,Microsoft: Still A Quality Growth Stock (MSFT) - Seeking Alpha,MSFT,Google RSS,positive,0.5774685740470886
 2026-12-30 17:15:46,Microsoft stock forecast: Rebound stalls near $465 ahead of Fed minutes - Traders Union,MSFT,Google RSS,negative,-0.956444263458252
@@ -22,6 +22,14 @@ date,headline,ticker,source,sentiment_label,compound
 2026-12-30 23:13:25,"Nvidia, Microsoft and Alphabet Just Got Major Vote of Confidence From Options Traders",MSFT,Yahoo RSS,positive,0.7440645694732666
 2026-12-30 23:51:20,"S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation —  ANT, UBER, INTC, NVDA, SPCX In Focus",NVDA,Yahoo RSS,negative,-0.916206419467926
 2026-12-30 23:13:25,"Nvidia, Microsoft and Alphabet Just Got Major Vote of Confidence From Options Traders",NVDA,Yahoo RSS,positive,0.7440645694732666
-2026-12-30 15:25:26,Tesla stock is headed for its first yearly drop since 2022 as AI and SpaceX merger hopes fade - Quartz,TSLA,Google RSS,negative,-0.9701579213142395
+2026-12-30 15:25:26,Tesla stock is headed for its first yearly drop since 2022 as AI and SpaceX merger hopes fade - Quartz,TSLA,Google RSS,negative,-0.9701579213142396
 2026-12-30 07:32:34,Tesla is headed for its biggest annual stock decline since 2022,TSLA,Bing RSS,negative,-0.9712698459625244
 2026-12-30 21:24:36,US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry,META,Yahoo RSS,negative,-0.9358729124069214
+2026-12-31 02:46:19,"US markets today: Nvidia, Apple to Meta - How Magnificent Seven stocks reacted to Wall Street's latest sell-off? - Livemint",AAPL,Google RSS,neutral,0.0
+2026-12-30 18:35:00,My Top 3 Stocks to Buy for 2027 - Nasdaq,GOOGL,Google RSS,neutral,0.0
+2026-12-30 21:48:07,"Amazon’s Instinct Deal Will Likely Have a Small Sales Impact, But It Offers Big Strategic Leverage",AMZN,Yahoo RSS,positive,0.7345253825187683
+2026-12-28 12:04:31,Microsoft stock dips amid SpaceX spending forecast: What's going on?,MSFT,Bing RSS,negative,-0.9513109922409058
+2026-12-31 03:07:00,Michael Burry sends a strong signal to Nvidia stock investors - TheStreet,NVDA,Google RSS,positive,0.9035548567771912
+2026-12-30 19:07:00,Michael Burry sends a strong signal to Nvidia stock investors,NVDA,Bing RSS,positive,0.9270221590995789
+2026-12-31 07:50:02,Procter & Gamble Is the Top Consumer Stock in Vanguard's High Dividend Yield ETF. Is It a Buy for 2027?,NVDA,Yahoo RSS,neutral,0.0
+2026-12-31 02:46:19,"US markets today: Nvidia, Apple to Meta - How Magnificent Seven stocks reacted to Wall Street's latest sell-off? - Livemint",META,Google RSS,neutral,0.0
