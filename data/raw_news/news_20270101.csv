@@ -24,3 +24,6 @@ date,headline,ticker,source,sentiment_label,compound
 2026-12-31 20:35:00,Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback. - MarketWatch,NVDA,Google RSS,negative,-0.7349588871002197
 2026-12-31 16:00:00,"Nvidia stock drops 42% from all-time high, leads US selloff",NVDA,Bing RSS,negative,-0.965755820274353
 2026-12-31 14:02:38,Tesla stock weekly forecast: Holds gains above key moving averages - Traders Union,TSLA,Google RSS,positive,0.8732672929763794
+2027-01-01 08:00:00,Apple Heads Into 2027 With Strong Momentum—and an Even Higher Bar to Clear,AAPL,Bing RSS,positive,0.9234796166419983
+2027-01-01 12:49:12,AMD’s 2027 Bull Case Starts at $466—With Wall Street’s Top Target Sitting Much Higher,MSFT,Yahoo RSS,neutral,0.0
+2027-01-01 12:49:12,AMD’s 2027 Bull Case Starts at $466—With Wall Street’s Top Target Sitting Much Higher,META,Yahoo RSS,neutral,0.0
