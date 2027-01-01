@@ -1,0 +1,23 @@
+date,headline,ticker,source,sentiment_label,compound
+2026-12-31 22:27:00,"Apple stock closes 2026 up 24%, continues longest positive streak since 2014 - 9to5Mac",AAPL,Google RSS,positive,0.942353367805481
+2026-12-29 19:00:00,"Dow Jones Tech Titan Apple Stock, Elon Musk-Led SpaceX Approach New Buy Points - Investor's Business Daily",AAPL,Google RSS,neutral,0.0
+2026-12-30 12:46:32,Apple Stock (AAPL): Forecasting the rally after an Elliott Wave flat correction - FXStreet,AAPL,Google RSS,neutral,0.0
+2026-12-31 14:27:00,"Apple stock closes 2026 up 24%, continues longest positive streak since 2014",AAPL,Bing RSS,positive,0.9418501257896423
+2026-12-31 16:40:09,Snap Stock's Real Test Is Its February Ad Sales,AAPL,Yahoo RSS,neutral,0.0
+2026-12-30 11:30:07,Alphabet Stock Has Multiple Growth Catalysts. Analysts See Upside in 2027. - Barchart.com,GOOGL,Google RSS,neutral,0.0
+2026-12-30 18:35:00,My Top 3 Stocks to Buy for 2027 - Nasdaq,GOOGL,Google RSS,neutral,0.0
+2026-12-30 03:30:00,Alphabet Stock Has Multiple Growth Catalysts. Analysts See Upside in 2027.,GOOGL,Bing RSS,positive,0.7132444977760315
+2026-12-25 20:11:00,Should You Buy Amazon Stock After U.S. Retailers' Fastest Holiday Sales Growth Since 2022? - Nasdaq,AMZN,Google RSS,neutral,0.0
+2026-12-29 18:03:00,Amazon sends a surprising signal to SpaceX stock investors,AMZN,Bing RSS,positive,0.8651188015937805
+2026-12-30 08:10:30,Microsoft: Still A Quality Growth Stock (MSFT) - Seeking Alpha,MSFT,Google RSS,positive,0.5774685740470886
+2026-12-31 19:20:12,Option traders moderately bearish in Microsoft with shares down 1.53% - TipRanks,MSFT,Google RSS,negative,-0.9711880683898926
+2026-12-30 00:11:00,Microsoft: Still A Quality Growth Stock,MSFT,Bing RSS,positive,0.6987435817718506
+2026-12-31 03:07:00,Michael Burry sends a strong signal to Nvidia stock investors - TheStreet,NVDA,Google RSS,positive,0.9035552740097046
+2026-12-31 13:49:43,NVIDIA Falls from Top Spot in U.S. Stock Market Cap; Historical Precedents Suggest Strong Rebound in Following Year - Moomoo,NVDA,Google RSS,negative,-0.5186663866043091
+2026-12-31 12:35:00,Nvidia’s stock is having its worst year since 2022 — why analysts are betting on a big 2027 comeback,NVDA,Bing RSS,negative,-0.9671174883842468
+2026-12-31 16:25:57,Tesla stock holds steady as buyers defend $378.72 support amid weak momentum - Traders Union,TSLA,Google RSS,negative,-0.9560306668281555
+2026-12-30 15:25:26,Tesla stock is headed for its first yearly drop since 2022 as AI and SpaceX merger hopes fade - Quartz,TSLA,Google RSS,negative,-0.9701579213142395
+2026-12-31 02:46:19,"US markets today: Nvidia, Apple to Meta - How Magnificent Seven stocks reacted to Wall Street's latest sell-off? - Livemint",META,Google RSS,neutral,0.0
+2026-12-31 14:04:00,"Dow Jones futures: Stock market breaks key levels; Meta, SpaceX, Amazon, Tesla near buy points to start 2027",META,Bing RSS,positive,0.8434147238731384
+2026-12-31 15:05:38,"The S&P 500's P/E fell this year, but there's no stock clearance sale",META,Yahoo RSS,negative,-0.9593366980552673
+2026-12-31 20:35:00,Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.,NVDA,MarketWatch Top,negative,-0.8435484170913696
