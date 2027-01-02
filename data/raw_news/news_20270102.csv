@@ -1,0 +1,21 @@
+date,headline,ticker,source,sentiment_label,compound
+2026-12-31 22:27:00,"Apple stock closes 2026 up 24%, continues longest positive streak since 2014 - 9to5Mac",AAPL,Google RSS,positive,0.942353367805481
+2026-12-29 19:00:00,"Dow Jones Tech Titan Apple Stock, Elon Musk-Led SpaceX Approach New Buy Points - Investor's Business Daily",AAPL,Google RSS,neutral,0.0
+2026-12-30 12:46:32,Apple Stock (AAPL): Forecasting the rally after an Elliott Wave flat correction - FXStreet,AAPL,Google RSS,neutral,0.0
+2026-12-31 14:27:00,"Apple stock closes 2026 up 24%, continues longest positive streak since 2014",AAPL,Bing RSS,positive,0.9418501257896423
+2027-01-01 08:00:00,Apple Heads Into 2027 With Strong Momentum—and an Even Higher Bar to Clear,AAPL,Bing RSS,positive,0.9234794974327087
+2026-12-30 11:30:07,Alphabet Stock Has Multiple Growth Catalysts. Analysts See Upside in 2027. - Barchart.com,GOOGL,Google RSS,neutral,0.0
+2027-01-01 20:32:00,The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements - 24/7 Wall St.,GOOGL,Google RSS,positive,0.8552401661872864
+2026-12-30 18:35:00,My Top 3 Stocks to Buy for 2027 - Nasdaq,GOOGL,Google RSS,neutral,0.0
+2027-01-01 22:33:29,PFF Charges 0.45% and Yields About 6.4%. Global X’s Preferred Stock ETF Charges 0.23% and Yields About 7.3%,GOOGL,Yahoo RSS,neutral,0.0
+2027-01-01 20:32:13,The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements,GOOGL,Yahoo RSS,positive,0.6604549884796143
+2026-12-29 16:50:04,Why Microsoft Stock Could Be the Top Dow Name to Bet on for a Bounce in 2027 - Barchart.com,MSFT,Google RSS,neutral,0.0
+2026-12-30 08:10:30,Microsoft: Still A Quality Growth Stock (MSFT) - Seeking Alpha,MSFT,Google RSS,positive,0.5774676203727722
+2026-12-30 00:11:00,Microsoft: Still A Quality Growth Stock,MSFT,Bing RSS,positive,0.6987437605857849
+2027-01-01 12:49:12,AMD’s 2027 Bull Case Starts at $466—With Wall Street’s Top Target Sitting Much Higher,MSFT,Yahoo RSS,neutral,0.0
+2026-12-31 20:35:00,Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback. - MarketWatch,NVDA,Google RSS,negative,-0.7349581122398376
+2026-12-31 03:07:00,Michael Burry sends a strong signal to Nvidia stock investors - TheStreet,NVDA,Google RSS,positive,0.9035548567771912
+2027-01-01 18:50:00,"The Best Growth Stocks to Buy in 2027 With $1,000 - Nasdaq",NVDA,Google RSS,neutral,0.0
+2026-12-30 15:25:26,Tesla stock is headed for its first yearly drop since 2022 as AI and SpaceX merger hopes fade - Quartz,TSLA,Google RSS,negative,-0.9701579213142395
+2026-12-31 02:46:19,"US markets today: Nvidia, Apple to Meta - How Magnificent Seven stocks reacted to Wall Street's latest sell-off? - Livemint",META,Google RSS,neutral,0.0
+2027-01-01 12:49:12,AMD’s 2027 Bull Case Starts at $466—With Wall Street’s Top Target Sitting Much Higher,META,Yahoo RSS,neutral,0.0
